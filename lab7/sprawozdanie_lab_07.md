@@ -2,7 +2,7 @@
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów  
 **Zajęcia nr / temat:** 7 / Gotowe architektury CNN — przegląd i porównanie  
-**Autor / grupa:** Oskar Pietrzak / …  
+**Autor / grupa:** Oskar Pietrzak / Gl.03  
 **Data:** 25.11.2026
 
 ## 1. Cel ćwiczenia
@@ -78,15 +78,3 @@ W każdym z pięciu przypadków błędnie klasyfikujący model umieścił właś
 - **Edge / wideo — MobileNetV3-small.** Uzyskał najkrótszy czas inferencji, 6,61 ms/obraz, przy 2,54 mln parametrów i 14 z 15 trafień w top-1. Wydajność całego toru wideo zależy także od preprocessingu i docelowego urządzenia.
 - Ocenę można rozszerzyć o więcej zdjęć każdej klasy, obiekty inne niż psy i powtórzenie pomiarów na docelowym urządzeniu edge.
 
----
-
-## Kryteria oceny (rubryka)
-
-| Element | Waga |
-|---|---:|
-| Poprawność implementacji | 40% |
-| Wyniki i ich interpretacja | 30% |
-| Czytelność kodu (PEP8, komentarze) | 20% |
-| Wnioski | 10% |
-
-Próg zaliczenia sprawozdań (O1): 90%. Oddanie: do tygodnia po zajęciach.
