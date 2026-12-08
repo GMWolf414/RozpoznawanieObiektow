@@ -2,7 +2,7 @@
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów
 **Zajęcia nr / temat:** 8 — ResNet: blok rezydualny i głębokie sieci
-**Autor / grupa:** …
+**Autor / grupa:** Oskar Pietrzak / Gl.03
 **Data:** 08.12.2026
 
 ## 1. Cel ćwiczenia
