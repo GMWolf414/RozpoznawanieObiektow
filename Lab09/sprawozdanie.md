@@ -2,8 +2,8 @@
 
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
 **Zajęcia nr / temat:** 9 — Klasyfikacja klatek nagrania gotowymi modelami (ResNet-50 vs MobileNetV3-Large)
-**Autor / grupa:** _uzupełnij_
-**Data:** 16.12.2026
+**Autor / grupa:** Oskar Pietrzak / Gl.03
+**Data:** 15.12.2026
 
 ## 1. Cel ćwiczenia
 
@@ -294,12 +294,4 @@ Niskie prawdopodobieństwa top-1 (średnio 0,18 dla ResNet-50 i 0,32 dla MobileN
 2. **Na GPU lżejszy model daje niewielki zysk** (ok. 9%), bo czas potoku zdominowany jest przez przetwarzanie pełnej klatki na CPU oraz dekodowanie i zapis wideo. Zwiększanie N powyżej 4 przynosi coraz mniejszy zysk.
 3. **Inferencja co N klatek opóźnia reakcję etykiety maksymalnie o (N−1)/FPS** (do ok. 292 ms przy N = 8) i jednocześnie tłumi krótkie skoki etykiety.
 4. **Zgodność top-1 = 0% nie świadczy o jakości modeli.** Wynika z niezgodnej adnotacji i niekorzystnego składu kadru: mały kubek na skraju pionowego obrazu, dominujące okno, ostre światło. Ranking top-3 pokazuje, że gdy przedmioty są wyraźnie widoczne, modele je rozpoznają (`cup`, `coffee mug`, `computer keyboard`). Na pierwszym miejscu wygrywa jednak obiekt największy w centralnym wycinku.
-5. **Kierunki poprawy:**
-   - powtórzyć ćwiczenie na własnym nagraniu w poziomie (16:9), 720p, 30 FPS, z przedmiotem z bliska w środku kadru i na neutralnym tle,
-   - adnotację wykonać po obejrzeniu filmu, a przed uruchomieniem modeli,
-   - aby przyspieszyć potok, skalować klatkę w OpenCV przed konwersją do PIL albo wykonywać preprocessing na GPU,
-   - dla scen z kilkoma przedmiotami użyć detekcji zamiast klasyfikacji całej klatki.
 
----
-
-Prowadzący: dr Tomasz Cieplak / mgr inż. Patryk Marek, Rok akademicki: 2026/27
