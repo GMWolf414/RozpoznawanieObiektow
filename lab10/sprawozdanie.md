@@ -2,7 +2,7 @@
 
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
 **Zajęcia nr / temat:** 10 — Transfer learning: własny rozpoznawacz obiektów
-**Autor / grupa:** _uzupełnij_
+**Autor / grupa:** Oskar Pietrzak / Gl.03
 **Data:** 16.12.2026
 
 ## 1. Cel ćwiczenia
@@ -263,14 +263,4 @@ Zbiór testowy nie był używany do żadnej decyzji, więc wyniki testowe są ni
 3. **Najlepszy wynik dało połączenie obu strategii:** najpierw głowica, potem 3–4 epoki fine-tuningu z LR 1e-4. Trafność testowa wyniosła 77,24% (+9,8 p.p. względem samej głowicy) przy dodatkowych 12,8 s. Lepszym punktem wyjścia była też architektura EfficientNet-B0 (ok. 75% przy obu strategiach).
 4. **Transfer learning wyraźnie przewyższa sieć uczoną od zera.** Najlepsze warianty są o 10–12 p.p. lepsze przy tym samym budżecie epok.
 5. **Główne źródła błędów:** częściowe wybielenie w szerokim kadrze, wątpliwe i sprzeczne etykiety (9 zdjęć w obu klasach) oraz dominanta koloru wody. Są to ograniczenia samej klasyfikacji całego obrazu.
-6. **Kierunki poprawy:**
-   - mocniejsza regularyzacja przy fine-tuningu (weight decay, wczesne zatrzymanie, mniejszy LR dla wczesnych warstw),
-   - częściowe dostrajanie tylko `layer4`,
-   - augmentacja kolorów (`ColorJitter`) ograniczająca wpływ dominanty wody,
-   - ważenie klas lub dobór progu decyzji, aby zmniejszyć przesunięcie w stronę `healthy`,
-   - kilka powtórzeń z różnymi ziarnami i większy zbiór testowy,
-   - usunięcie 9 zdjęć ze sprzecznymi etykietami i przegląd etykiet zdjęć mylonych przez wszystkie modele.
 
----
-
-Prowadzący: dr Tomasz Cieplak / mgr inż. Patryk Marek, Rok akademicki: 2026/27
