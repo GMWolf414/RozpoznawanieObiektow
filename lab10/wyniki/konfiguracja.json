@@ -1,0 +1,23 @@
+{
+  "DEVICE_NAME": "Tesla T4",
+  "KAGGLE_DATASET": "vencerlanz09/healthy-and-bleached-corals-image-classification",
+  "LOCAL_DATA": null,
+  "SEED": 42,
+  "SPLIT": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "DUP_HAMMING": 12,
+  "MIN_PER_CLASS": 10,
+  "BATCH_SIZE": 32,
+  "EPOCHS": 10,
+  "LR_FE": 0.001,
+  "LR_FT": 0.0001,
+  "NUM_WORKERS": 2,
+  "RUN_EXTRA_EFFICIENTNET": true,
+  "RUN_EXTRA_STAGED": true,
+  "RUN_EXTRA_SCRATCH": true,
+  "STAGED_EPOCHS": 4,
+  "LR_SCRATCH": 0.001
+}

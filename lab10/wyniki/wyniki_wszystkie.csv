@@ -1,0 +1,7 @@
+wariant,architektura,strategia,LR,epoki,uczone_parametry,wybrana_epoka,val_acc_%,test_acc_%,bledy_test,czas_treningu_s
+R18 ekstrakcja cech,ResNet-18,ekstrakcja cech,0.001,10,1026,8,82.98,67.48,40,25.9
+R18 fine-tuning,ResNet-18,fine-tuning,0.0001,10,11177538,7,85.11,72.36,34,26.7
+EffB0 ekstrakcja cech,EfficientNet-B0,ekstrakcja cech,0.001,10,2562,10,85.11,75.61,30,21.8
+EffB0 fine-tuning,EfficientNet-B0,fine-tuning,0.0001,10,4010110,7,90.07,74.8,31,39.5
+R18 głowica → fine-tuning,ResNet-18,etapowo: głowica 8 ep. + FT,0.0001,4,11177538,3,84.4,77.24,28,12.8
+Własna CNN od zera,SmallCNN (5 bloków),"od zera, losowe wagi",0.001,10,979746,9,81.56,65.04,43,25.2
