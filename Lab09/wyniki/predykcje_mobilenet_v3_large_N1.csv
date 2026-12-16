@@ -1,0 +1,661 @@
+klatka,czas_s,top1,top1_prob,top2,top2_prob,top3,top3_prob,wywolanie_modelu,klatka_zrodlowa_predykcji
+0,0.0000,matchstick,0.0423,digital clock,0.0207,spotlight,0.0148,True,0
+1,0.0417,dining table,0.0597,window shade,0.0528,four-poster,0.0468,True,1
+2,0.0833,dining table,0.2783,window shade,0.1124,shoji,0.0599,True,2
+3,0.1250,dining table,0.3456,window shade,0.1272,restaurant,0.0727,True,3
+4,0.1667,dining table,0.2330,window shade,0.1616,shoji,0.0672,True,4
+5,0.2083,window shade,0.1967,dining table,0.1883,shoji,0.0732,True,5
+6,0.2500,window shade,0.2653,dining table,0.1889,shoji,0.0735,True,6
+7,0.2917,window shade,0.2833,dining table,0.1410,shoji,0.1321,True,7
+8,0.3333,window shade,0.2940,dining table,0.1661,shoji,0.1044,True,8
+9,0.3750,window shade,0.3477,dining table,0.1332,shoji,0.1040,True,9
+10,0.4167,window shade,0.3595,dining table,0.1306,shoji,0.1021,True,10
+11,0.4583,window shade,0.3777,dining table,0.1390,shoji,0.0812,True,11
+12,0.5000,window shade,0.3754,dining table,0.1461,shoji,0.0515,True,12
+13,0.5417,window shade,0.3815,dining table,0.1459,shoji,0.0510,True,13
+14,0.5833,window shade,0.3836,dining table,0.1491,shoji,0.0484,True,14
+15,0.6250,window shade,0.3865,dining table,0.1482,shoji,0.0474,True,15
+16,0.6667,window shade,0.3808,dining table,0.1518,shoji,0.0478,True,16
+17,0.7083,window shade,0.3925,dining table,0.1468,shoji,0.0436,True,17
+18,0.7500,window shade,0.3904,dining table,0.1480,shoji,0.0434,True,18
+19,0.7917,window shade,0.4060,dining table,0.1397,shoji,0.0441,True,19
+20,0.8333,window shade,0.4114,dining table,0.1373,shoji,0.0435,True,20
+21,0.8750,window shade,0.3939,dining table,0.1442,shoji,0.0428,True,21
+22,0.9167,window shade,0.3919,dining table,0.1462,shoji,0.0404,True,22
+23,0.9583,window shade,0.3914,dining table,0.1518,shoji,0.0402,True,23
+24,1.0000,window shade,0.3941,dining table,0.1488,shoji,0.0399,True,24
+25,1.0417,window shade,0.4120,dining table,0.1715,washbasin,0.0356,True,25
+26,1.0833,window shade,0.3364,dining table,0.2275,shoji,0.0413,True,26
+27,1.1250,window shade,0.3425,dining table,0.2288,shoji,0.0366,True,27
+28,1.1667,window shade,0.3362,dining table,0.2428,restaurant,0.0372,True,28
+29,1.2083,window shade,0.3007,dining table,0.2464,restaurant,0.0462,True,29
+30,1.2500,window shade,0.2981,dining table,0.2526,restaurant,0.0494,True,30
+31,1.2917,window shade,0.3403,dining table,0.2566,restaurant,0.0456,True,31
+32,1.3333,window shade,0.3576,dining table,0.2575,restaurant,0.0433,True,32
+33,1.3750,window shade,0.3480,dining table,0.2741,restaurant,0.0408,True,33
+34,1.4167,window shade,0.3501,dining table,0.2796,restaurant,0.0362,True,34
+35,1.4583,window shade,0.3522,dining table,0.2841,restaurant,0.0338,True,35
+36,1.5000,window shade,0.3515,dining table,0.2909,restaurant,0.0308,True,36
+37,1.5417,window shade,0.3545,dining table,0.2899,restaurant,0.0306,True,37
+38,1.5833,window shade,0.3569,dining table,0.2873,restaurant,0.0308,True,38
+39,1.6250,window shade,0.3501,dining table,0.2955,restaurant,0.0309,True,39
+40,1.6667,window shade,0.3499,dining table,0.2954,restaurant,0.0306,True,40
+41,1.7083,window shade,0.3512,dining table,0.2933,restaurant,0.0315,True,41
+42,1.7500,window shade,0.3466,dining table,0.2954,restaurant,0.0313,True,42
+43,1.7917,window shade,0.3512,dining table,0.2895,restaurant,0.0314,True,43
+44,1.8333,window shade,0.3486,dining table,0.2922,restaurant,0.0315,True,44
+45,1.8750,window shade,0.3566,dining table,0.2829,restaurant,0.0312,True,45
+46,1.9167,window shade,0.3663,dining table,0.2711,restaurant,0.0308,True,46
+47,1.9583,window shade,0.3646,dining table,0.2675,restaurant,0.0310,True,47
+48,2.0000,window shade,0.3653,dining table,0.2691,restaurant,0.0308,True,48
+49,2.0417,window shade,0.3798,dining table,0.2562,restaurant,0.0303,True,49
+50,2.0833,window shade,0.3798,dining table,0.2519,restaurant,0.0302,True,50
+51,2.1250,window shade,0.3791,dining table,0.2451,restaurant,0.0296,True,51
+52,2.1667,window shade,0.3696,dining table,0.2476,restaurant,0.0294,True,52
+53,2.2083,window shade,0.3715,dining table,0.2460,restaurant,0.0292,True,53
+54,2.2500,window shade,0.3600,dining table,0.2578,restaurant,0.0300,True,54
+55,2.2917,window shade,0.3517,dining table,0.2629,restaurant,0.0306,True,55
+56,2.3333,window shade,0.3322,dining table,0.2831,restaurant,0.0318,True,56
+57,2.3750,window shade,0.3143,dining table,0.2996,restaurant,0.0315,True,57
+58,2.4167,window shade,0.3076,dining table,0.3048,restaurant,0.0313,True,58
+59,2.4583,window shade,0.3226,dining table,0.2957,restaurant,0.0315,True,59
+60,2.5000,window shade,0.3227,dining table,0.2900,restaurant,0.0311,True,60
+61,2.5417,window shade,0.3109,dining table,0.2952,restaurant,0.0333,True,61
+62,2.5833,window shade,0.3052,dining table,0.3022,restaurant,0.0341,True,62
+63,2.6250,dining table,0.3074,window shade,0.3060,restaurant,0.0336,True,63
+64,2.6667,window shade,0.3156,dining table,0.2984,restaurant,0.0350,True,64
+65,2.7083,window shade,0.3231,dining table,0.2936,restaurant,0.0332,True,65
+66,2.7500,window shade,0.3123,dining table,0.2980,restaurant,0.0338,True,66
+67,2.7917,window shade,0.3067,dining table,0.3041,restaurant,0.0360,True,67
+68,2.8333,window shade,0.3176,dining table,0.2936,restaurant,0.0357,True,68
+69,2.8750,window shade,0.3185,dining table,0.2889,restaurant,0.0350,True,69
+70,2.9167,window shade,0.3145,dining table,0.2878,restaurant,0.0356,True,70
+71,2.9583,dining table,0.3017,window shade,0.2945,restaurant,0.0363,True,71
+72,3.0000,window shade,0.3009,dining table,0.2998,restaurant,0.0371,True,72
+73,3.0417,dining table,0.3134,window shade,0.2815,restaurant,0.0373,True,73
+74,3.0833,dining table,0.3092,window shade,0.2851,restaurant,0.0369,True,74
+75,3.1250,dining table,0.3057,window shade,0.2870,restaurant,0.0369,True,75
+76,3.1667,dining table,0.2986,window shade,0.2936,restaurant,0.0384,True,76
+77,3.2083,dining table,0.2976,window shade,0.2898,restaurant,0.0377,True,77
+78,3.2500,dining table,0.3012,window shade,0.2915,restaurant,0.0370,True,78
+79,3.2917,dining table,0.2994,window shade,0.2891,restaurant,0.0375,True,79
+80,3.3333,dining table,0.2986,window shade,0.2846,restaurant,0.0376,True,80
+81,3.3750,dining table,0.2921,window shade,0.2829,restaurant,0.0386,True,81
+82,3.4167,dining table,0.2902,window shade,0.2808,restaurant,0.0390,True,82
+83,3.4583,dining table,0.2942,window shade,0.2708,restaurant,0.0397,True,83
+84,3.5000,dining table,0.2993,window shade,0.2623,restaurant,0.0379,True,84
+85,3.5417,dining table,0.3016,window shade,0.2566,restaurant,0.0379,True,85
+86,3.5833,dining table,0.2979,window shade,0.2568,restaurant,0.0381,True,86
+87,3.6250,dining table,0.3033,window shade,0.2448,restaurant,0.0386,True,87
+88,3.6667,dining table,0.3039,window shade,0.2429,restaurant,0.0382,True,88
+89,3.7083,dining table,0.2978,window shade,0.2506,restaurant,0.0381,True,89
+90,3.7500,dining table,0.2973,window shade,0.2487,restaurant,0.0385,True,90
+91,3.7917,dining table,0.3002,window shade,0.2409,restaurant,0.0410,True,91
+92,3.8333,dining table,0.3034,window shade,0.2340,restaurant,0.0424,True,92
+93,3.8750,dining table,0.3063,window shade,0.2363,restaurant,0.0422,True,93
+94,3.9167,dining table,0.3074,window shade,0.2365,restaurant,0.0423,True,94
+95,3.9583,dining table,0.3164,window shade,0.2335,restaurant,0.0424,True,95
+96,4.0000,dining table,0.3154,window shade,0.2268,restaurant,0.0431,True,96
+97,4.0417,dining table,0.3178,window shade,0.2288,restaurant,0.0426,True,97
+98,4.0833,dining table,0.3170,window shade,0.2305,restaurant,0.0419,True,98
+99,4.1250,dining table,0.3057,window shade,0.2382,restaurant,0.0416,True,99
+100,4.1667,dining table,0.3056,window shade,0.2426,restaurant,0.0417,True,100
+101,4.2083,dining table,0.3049,window shade,0.2382,restaurant,0.0413,True,101
+102,4.2500,dining table,0.3068,window shade,0.2340,restaurant,0.0424,True,102
+103,4.2917,dining table,0.3058,window shade,0.2352,restaurant,0.0414,True,103
+104,4.3333,dining table,0.3072,window shade,0.2320,restaurant,0.0421,True,104
+105,4.3750,dining table,0.3049,window shade,0.2314,restaurant,0.0429,True,105
+106,4.4167,dining table,0.3068,window shade,0.2340,restaurant,0.0416,True,106
+107,4.4583,dining table,0.3066,window shade,0.2350,restaurant,0.0415,True,107
+108,4.5000,dining table,0.3084,window shade,0.2383,restaurant,0.0394,True,108
+109,4.5417,dining table,0.2574,window shade,0.2453,shower curtain,0.0392,True,109
+110,4.5833,window shade,0.2934,dining table,0.2003,shower curtain,0.0427,True,110
+111,4.6250,window shade,0.3257,dining table,0.1495,shower curtain,0.0665,True,111
+112,4.6667,window shade,0.4004,shower curtain,0.1273,dining table,0.1047,True,112
+113,4.7083,window shade,0.3997,shower curtain,0.2308,dining table,0.0837,True,113
+114,4.7500,window shade,0.4228,shower curtain,0.2733,mosquito net,0.0466,True,114
+115,4.7917,window shade,0.3831,shower curtain,0.0919,dining table,0.0632,True,115
+116,4.8333,window shade,0.1345,jean,0.0617,dining table,0.0613,True,116
+117,4.8750,window shade,0.0746,potter's wheel,0.0746,jean,0.0620,True,117
+118,4.9167,crossword puzzle,0.1020,cleaver,0.0641,quill,0.0460,True,118
+119,4.9583,crossword puzzle,0.2611,quill,0.0910,cleaver,0.0463,True,119
+120,5.0000,crossword puzzle,0.3476,quill,0.0568,wooden spoon,0.0362,True,120
+121,5.0417,crossword puzzle,0.3326,quill,0.0534,cleaver,0.0356,True,121
+122,5.0833,crossword puzzle,0.3509,quill,0.0602,cleaver,0.0351,True,122
+123,5.1250,crossword puzzle,0.3570,quill,0.0569,cleaver,0.0378,True,123
+124,5.1667,crossword puzzle,0.3556,quill,0.0737,cleaver,0.0340,True,124
+125,5.2083,crossword puzzle,0.3616,quill,0.0810,cleaver,0.0356,True,125
+126,5.2500,crossword puzzle,0.3681,quill,0.0787,cleaver,0.0303,True,126
+127,5.2917,crossword puzzle,0.3738,quill,0.0728,cleaver,0.0308,True,127
+128,5.3333,crossword puzzle,0.3515,quill,0.0603,cleaver,0.0352,True,128
+129,5.3750,crossword puzzle,0.3244,quill,0.0655,wooden spoon,0.0310,True,129
+130,5.4167,crossword puzzle,0.3249,quill,0.0716,cleaver,0.0326,True,130
+131,5.4583,crossword puzzle,0.3548,quill,0.0820,cleaver,0.0253,True,131
+132,5.5000,crossword puzzle,0.3209,quill,0.0860,wooden spoon,0.0295,True,132
+133,5.5417,crossword puzzle,0.3021,quill,0.0643,cleaver,0.0332,True,133
+134,5.5833,crossword puzzle,0.3287,quill,0.0717,wooden spoon,0.0268,True,134
+135,5.6250,crossword puzzle,0.3314,quill,0.0751,cleaver,0.0267,True,135
+136,5.6667,crossword puzzle,0.3568,quill,0.0866,cleaver,0.0264,True,136
+137,5.7083,crossword puzzle,0.4339,quill,0.0707,cleaver,0.0209,True,137
+138,5.7500,crossword puzzle,0.4136,quill,0.0754,cleaver,0.0198,True,138
+139,5.7917,crossword puzzle,0.4276,quill,0.0746,cleaver,0.0158,True,139
+140,5.8333,crossword puzzle,0.4564,quill,0.0747,hammer,0.0152,True,140
+141,5.8750,crossword puzzle,0.4244,quill,0.0698,cleaver,0.0174,True,141
+142,5.9167,crossword puzzle,0.4082,quill,0.0758,wooden spoon,0.0200,True,142
+143,5.9583,crossword puzzle,0.3080,quill,0.0963,hammer,0.0251,True,143
+144,6.0000,crossword puzzle,0.2611,quill,0.0924,shoji,0.0266,True,144
+145,6.0417,crossword puzzle,0.2373,quill,0.1035,hammer,0.0298,True,145
+146,6.0833,crossword puzzle,0.2351,quill,0.1167,hammer,0.0325,True,146
+147,6.1250,crossword puzzle,0.2348,quill,0.1128,hammer,0.0367,True,147
+148,6.1667,crossword puzzle,0.2329,quill,0.1291,hammer,0.0300,True,148
+149,6.2083,crossword puzzle,0.2297,quill,0.1394,hammer,0.0332,True,149
+150,6.2500,crossword puzzle,0.2266,quill,0.1536,hammer,0.0360,True,150
+151,6.2917,crossword puzzle,0.2123,quill,0.1626,hammer,0.0369,True,151
+152,6.3333,crossword puzzle,0.2402,quill,0.1329,hammer,0.0365,True,152
+153,6.3750,crossword puzzle,0.2071,quill,0.1364,shoji,0.0356,True,153
+154,6.4167,crossword puzzle,0.1866,quill,0.1494,shoji,0.0414,True,154
+155,6.4583,crossword puzzle,0.1907,quill,0.1517,hammer,0.0382,True,155
+156,6.5000,crossword puzzle,0.1847,quill,0.1516,shoji,0.0394,True,156
+157,6.5417,crossword puzzle,0.1967,quill,0.1491,hammer,0.0377,True,157
+158,6.5833,crossword puzzle,0.2044,quill,0.1487,shoji,0.0402,True,158
+159,6.6250,crossword puzzle,0.2108,quill,0.1606,shoji,0.0409,True,159
+160,6.6667,crossword puzzle,0.1963,quill,0.1592,shoji,0.0446,True,160
+161,6.7083,crossword puzzle,0.2100,quill,0.1487,shoji,0.0488,True,161
+162,6.7500,quill,0.1830,crossword puzzle,0.1811,hammer,0.0482,True,162
+163,6.7917,crossword puzzle,0.1900,quill,0.1634,hammer,0.0466,True,163
+164,6.8333,quill,0.1766,crossword puzzle,0.1753,hammer,0.0411,True,164
+165,6.8750,quill,0.1901,crossword puzzle,0.1572,shoji,0.0401,True,165
+166,6.9167,quill,0.1879,crossword puzzle,0.1736,shoji,0.0370,True,166
+167,6.9583,quill,0.2159,crossword puzzle,0.2131,shoji,0.0319,True,167
+168,7.0000,quill,0.2086,crossword puzzle,0.1917,shoji,0.0358,True,168
+169,7.0417,quill,0.2429,crossword puzzle,0.1882,shoji,0.0345,True,169
+170,7.0833,quill,0.2498,crossword puzzle,0.1931,shoji,0.0334,True,170
+171,7.1250,quill,0.2561,crossword puzzle,0.1899,hammer,0.0323,True,171
+172,7.1667,quill,0.2437,crossword puzzle,0.2306,shoji,0.0308,True,172
+173,7.2083,quill,0.2257,crossword puzzle,0.2253,shoji,0.0356,True,173
+174,7.2500,quill,0.2420,crossword puzzle,0.2164,shoji,0.0357,True,174
+175,7.2917,quill,0.2642,crossword puzzle,0.2095,shoji,0.0373,True,175
+176,7.3333,quill,0.2497,crossword puzzle,0.2175,shoji,0.0344,True,176
+177,7.3750,quill,0.2482,crossword puzzle,0.1907,shoji,0.0325,True,177
+178,7.4167,crossword puzzle,0.2138,quill,0.2041,shoji,0.0375,True,178
+179,7.4583,crossword puzzle,0.2458,quill,0.1874,shoji,0.0365,True,179
+180,7.5000,crossword puzzle,0.2222,quill,0.1994,shoji,0.0360,True,180
+181,7.5417,crossword puzzle,0.2654,quill,0.1996,shoji,0.0291,True,181
+182,7.5833,crossword puzzle,0.2589,quill,0.1706,shoji,0.0310,True,182
+183,7.6250,crossword puzzle,0.2428,quill,0.1790,shoji,0.0299,True,183
+184,7.6667,crossword puzzle,0.2200,quill,0.1970,shoji,0.0289,True,184
+185,7.7083,quill,0.2157,crossword puzzle,0.2128,shoji,0.0293,True,185
+186,7.7500,crossword puzzle,0.2444,quill,0.2159,shoji,0.0286,True,186
+187,7.7917,quill,0.2263,crossword puzzle,0.2167,shoji,0.0310,True,187
+188,7.8333,quill,0.2369,crossword puzzle,0.1961,shoji,0.0307,True,188
+189,7.8750,quill,0.2644,crossword puzzle,0.1905,shoji,0.0284,True,189
+190,7.9167,quill,0.2543,crossword puzzle,0.1857,shoji,0.0324,True,190
+191,7.9583,crossword puzzle,0.2723,quill,0.1833,shoji,0.0361,True,191
+192,8.0000,crossword puzzle,0.3156,quill,0.1711,shoji,0.0279,True,192
+193,8.0417,crossword puzzle,0.2605,quill,0.1701,shoji,0.0324,True,193
+194,8.0833,quill,0.2401,crossword puzzle,0.2122,shoji,0.0328,True,194
+195,8.1250,quill,0.2243,crossword puzzle,0.1938,shoji,0.0348,True,195
+196,8.1667,quill,0.2307,crossword puzzle,0.1971,shoji,0.0284,True,196
+197,8.2083,quill,0.2273,crossword puzzle,0.1804,shoji,0.0242,True,197
+198,8.2500,crossword puzzle,0.2244,quill,0.2045,shoji,0.0256,True,198
+199,8.2917,crossword puzzle,0.2438,quill,0.2044,shoji,0.0220,True,199
+200,8.3333,crossword puzzle,0.2331,quill,0.1739,cleaver,0.0238,True,200
+201,8.3750,quill,0.2147,crossword puzzle,0.2034,spatula,0.0223,True,201
+202,8.4167,quill,0.2445,crossword puzzle,0.1471,cleaver,0.0239,True,202
+203,8.4583,quill,0.2331,crossword puzzle,0.1324,cleaver,0.0263,True,203
+204,8.5000,quill,0.2803,crossword puzzle,0.1110,cleaver,0.0263,True,204
+205,8.5417,quill,0.2524,crossword puzzle,0.1295,spatula,0.0244,True,205
+206,8.5833,quill,0.2225,crossword puzzle,0.1410,spatula,0.0245,True,206
+207,8.6250,quill,0.2240,crossword puzzle,0.1433,cleaver,0.0271,True,207
+208,8.6667,quill,0.2000,crossword puzzle,0.1656,cleaver,0.0279,True,208
+209,8.7083,quill,0.2094,crossword puzzle,0.1712,mortar,0.0277,True,209
+210,8.7500,crossword puzzle,0.1932,quill,0.1833,mortar,0.0312,True,210
+211,8.7917,crossword puzzle,0.2281,quill,0.1414,mortar,0.0316,True,211
+212,8.8333,crossword puzzle,0.2150,quill,0.1444,mortar,0.0323,True,212
+213,8.8750,quill,0.1816,crossword puzzle,0.1767,cleaver,0.0279,True,213
+214,8.9167,quill,0.1807,crossword puzzle,0.1361,mortar,0.0329,True,214
+215,8.9583,quill,0.1664,crossword puzzle,0.1489,mortar,0.0323,True,215
+216,9.0000,crossword puzzle,0.1698,quill,0.1397,mortar,0.0302,True,216
+217,9.0417,quill,0.1490,crossword puzzle,0.1417,cleaver,0.0354,True,217
+218,9.0833,crossword puzzle,0.1818,quill,0.1092,restaurant,0.0354,True,218
+219,9.1250,crossword puzzle,0.0903,restaurant,0.0629,quill,0.0530,True,219
+220,9.1667,restaurant,0.1271,plate,0.0321,dining table,0.0319,True,220
+221,9.2083,restaurant,0.1648,dining table,0.0724,window shade,0.0669,True,221
+222,9.2500,restaurant,0.1628,window shade,0.1556,dining table,0.0782,True,222
+223,9.2917,window shade,0.3014,restaurant,0.0908,dining table,0.0501,True,223
+224,9.3333,window shade,0.5161,restaurant,0.0440,shoji,0.0278,True,224
+225,9.3750,window shade,0.5878,restaurant,0.0363,shoji,0.0315,True,225
+226,9.4167,window shade,0.5823,notebook,0.0424,shoji,0.0379,True,226
+227,9.4583,window shade,0.3667,notebook,0.0983,laptop,0.0382,True,227
+228,9.5000,window shade,0.2821,notebook,0.1181,laptop,0.0438,True,228
+229,9.5417,window shade,0.2354,notebook,0.1075,laptop,0.0442,True,229
+230,9.5833,window shade,0.2885,notebook,0.0865,laptop,0.0323,True,230
+231,9.6250,window shade,0.2841,notebook,0.0910,laptop,0.0343,True,231
+232,9.6667,window shade,0.2991,notebook,0.1096,laptop,0.0410,True,232
+233,9.7083,window shade,0.3541,notebook,0.0853,shoji,0.0375,True,233
+234,9.7500,window shade,0.3741,notebook,0.0952,shoji,0.0352,True,234
+235,9.7917,window shade,0.3766,notebook,0.0975,shoji,0.0342,True,235
+236,9.8333,window shade,0.3824,notebook,0.0843,studio couch,0.0393,True,236
+237,9.8750,window shade,0.3396,notebook,0.1105,studio couch,0.0368,True,237
+238,9.9167,window shade,0.3687,notebook,0.0970,studio couch,0.0379,True,238
+239,9.9583,window shade,0.3864,notebook,0.0900,studio couch,0.0561,True,239
+240,10.0000,window shade,0.3741,notebook,0.0902,studio couch,0.0561,True,240
+241,10.0417,window shade,0.3511,notebook,0.0985,studio couch,0.0536,True,241
+242,10.0833,window shade,0.3379,notebook,0.1152,studio couch,0.0422,True,242
+243,10.1250,window shade,0.2975,notebook,0.1060,laptop,0.0286,True,243
+244,10.1667,window shade,0.3165,notebook,0.1016,laptop,0.0300,True,244
+245,10.2083,window shade,0.2522,notebook,0.1293,laptop,0.0349,True,245
+246,10.2500,window shade,0.2320,notebook,0.1478,laptop,0.0410,True,246
+247,10.2917,window shade,0.2312,notebook,0.1550,laptop,0.0437,True,247
+248,10.3333,window shade,0.2224,notebook,0.1801,laptop,0.0520,True,248
+249,10.3750,notebook,0.2165,window shade,0.2061,laptop,0.0602,True,249
+250,10.4167,notebook,0.2415,window shade,0.1704,laptop,0.0756,True,250
+251,10.4583,notebook,0.2153,window shade,0.1818,laptop,0.0728,True,251
+252,10.5000,notebook,0.2201,window shade,0.1493,laptop,0.0680,True,252
+253,10.5417,notebook,0.3832,laptop,0.1093,window shade,0.0705,True,253
+254,10.5833,notebook,0.3776,laptop,0.0946,window shade,0.0482,True,254
+255,10.6250,notebook,0.3845,laptop,0.0834,window shade,0.0540,True,255
+256,10.6667,notebook,0.3077,window shade,0.1316,laptop,0.0533,True,256
+257,10.7083,notebook,0.2180,window shade,0.1947,harmonica,0.0443,True,257
+258,10.7500,notebook,0.3436,window shade,0.1147,laptop,0.0491,True,258
+259,10.7917,notebook,0.3708,window shade,0.0983,laptop,0.0535,True,259
+260,10.8333,notebook,0.3068,window shade,0.1211,laptop,0.0471,True,260
+261,10.8750,notebook,0.2717,window shade,0.1163,cellular telephone,0.0484,True,261
+262,10.9167,notebook,0.2347,window shade,0.1273,cellular telephone,0.0559,True,262
+263,10.9583,notebook,0.2613,window shade,0.1217,cellular telephone,0.0656,True,263
+264,11.0000,notebook,0.1682,window shade,0.1532,cellular telephone,0.0648,True,264
+265,11.0417,window shade,0.1574,notebook,0.1337,cellular telephone,0.0542,True,265
+266,11.0833,window shade,0.1551,notebook,0.1488,cellular telephone,0.0505,True,266
+267,11.1250,notebook,0.1531,window shade,0.1270,cellular telephone,0.0644,True,267
+268,11.1667,notebook,0.1658,window shade,0.1244,cellular telephone,0.0711,True,268
+269,11.2083,window shade,0.1550,notebook,0.1398,cellular telephone,0.0774,True,269
+270,11.2500,window shade,0.1687,notebook,0.0857,cellular telephone,0.0768,True,270
+271,11.2917,window shade,0.1503,cellular telephone,0.0796,harmonica,0.0641,True,271
+272,11.3333,window shade,0.1503,cellular telephone,0.0766,harmonica,0.0643,True,272
+273,11.3750,window shade,0.1585,cellular telephone,0.0773,notebook,0.0547,True,273
+274,11.4167,window shade,0.1783,cellular telephone,0.0777,notebook,0.0520,True,274
+275,11.4583,window shade,0.1620,cellular telephone,0.0887,harmonica,0.0504,True,275
+276,11.5000,window shade,0.1541,cellular telephone,0.0858,notebook,0.0566,True,276
+277,11.5417,window shade,0.1626,cellular telephone,0.0672,notebook,0.0461,True,277
+278,11.5833,window shade,0.1877,cellular telephone,0.0564,notebook,0.0459,True,278
+279,11.6250,window shade,0.1948,Loafer,0.0503,notebook,0.0432,True,279
+280,11.6667,window shade,0.1494,Loafer,0.0788,cellular telephone,0.0483,True,280
+281,11.7083,window shade,0.1536,Loafer,0.0613,cellular telephone,0.0531,True,281
+282,11.7500,window shade,0.1341,notebook,0.0622,Loafer,0.0570,True,282
+283,11.7917,window shade,0.1350,Loafer,0.0527,cellular telephone,0.0512,True,283
+284,11.8333,window shade,0.1462,Loafer,0.0570,sock,0.0508,True,284
+285,11.8750,window shade,0.1650,sock,0.0559,Loafer,0.0548,True,285
+286,11.9167,window shade,0.1746,sock,0.0627,jean,0.0556,True,286
+287,11.9583,window shade,0.1573,sock,0.0640,Loafer,0.0589,True,287
+288,12.0000,window shade,0.1170,sock,0.0677,Loafer,0.0553,True,288
+289,12.0417,window shade,0.1173,sock,0.0861,Loafer,0.0458,True,289
+290,12.0833,window shade,0.1204,sock,0.0751,notebook,0.0463,True,290
+291,12.1250,window shade,0.1138,sock,0.0673,cellular telephone,0.0486,True,291
+292,12.1667,window shade,0.1215,cellular telephone,0.0620,notebook,0.0497,True,292
+293,12.2083,window shade,0.1285,cellular telephone,0.0725,notebook,0.0645,True,293
+294,12.2500,window shade,0.0990,cellular telephone,0.0726,notebook,0.0692,True,294
+295,12.2917,window shade,0.0926,cellular telephone,0.0768,notebook,0.0692,True,295
+296,12.3333,window shade,0.1000,cellular telephone,0.0803,notebook,0.0731,True,296
+297,12.3750,window shade,0.1108,notebook,0.0774,cellular telephone,0.0729,True,297
+298,12.4167,window shade,0.1380,notebook,0.0804,cellular telephone,0.0702,True,298
+299,12.4583,window shade,0.1566,notebook,0.0812,cellular telephone,0.0770,True,299
+300,12.5000,window shade,0.1537,notebook,0.0967,cellular telephone,0.0798,True,300
+301,12.5417,window shade,0.1680,cellular telephone,0.0786,notebook,0.0666,True,301
+302,12.5833,window shade,0.1614,notebook,0.0730,cellular telephone,0.0712,True,302
+303,12.6250,window shade,0.1535,notebook,0.0739,cellular telephone,0.0618,True,303
+304,12.6667,window shade,0.1454,notebook,0.0730,cellular telephone,0.0551,True,304
+305,12.7083,window shade,0.1244,notebook,0.1148,cellular telephone,0.0830,True,305
+306,12.7500,notebook,0.1887,window shade,0.0969,harmonica,0.0810,True,306
+307,12.7917,notebook,0.1482,window shade,0.1041,cellular telephone,0.0755,True,307
+308,12.8333,notebook,0.1681,window shade,0.1063,harmonica,0.0867,True,308
+309,12.8750,notebook,0.1920,cellular telephone,0.0882,window shade,0.0863,True,309
+310,12.9167,notebook,0.1416,harmonica,0.1016,window shade,0.0965,True,310
+311,12.9583,notebook,0.3088,window shade,0.0691,harmonica,0.0663,True,311
+312,13.0000,notebook,0.2932,window shade,0.0841,harmonica,0.0749,True,312
+313,13.0417,notebook,0.2016,window shade,0.0976,studio couch,0.0804,True,313
+314,13.0833,notebook,0.2389,window shade,0.0771,remote control,0.0747,True,314
+315,13.1250,notebook,0.2872,studio couch,0.0572,remote control,0.0529,True,315
+316,13.1667,notebook,0.3060,remote control,0.0612,studio couch,0.0535,True,316
+317,13.2083,notebook,0.3837,studio couch,0.0661,window shade,0.0475,True,317
+318,13.2500,notebook,0.1367,window shade,0.0885,studio couch,0.0578,True,318
+319,13.2917,notebook,0.2350,window shade,0.0832,studio couch,0.0606,True,319
+320,13.3333,notebook,0.2320,window shade,0.0912,cleaver,0.0410,True,320
+321,13.3750,notebook,0.1664,window shade,0.1293,window screen,0.0377,True,321
+322,13.4167,notebook,0.2995,window shade,0.1032,cleaver,0.0374,True,322
+323,13.4583,notebook,0.3518,cleaver,0.0863,window shade,0.0693,True,323
+324,13.5000,notebook,0.3958,cleaver,0.0932,window shade,0.0492,True,324
+325,13.5417,window shade,0.1808,cleaver,0.0948,window screen,0.0644,True,325
+326,13.5833,window shade,0.3400,window screen,0.0695,rocking chair,0.0325,True,326
+327,13.6250,window shade,0.2067,shower curtain,0.1685,rocking chair,0.0609,True,327
+328,13.6667,shower curtain,0.1670,rocking chair,0.0685,wool,0.0536,True,328
+329,13.7083,wool,0.1125,shower curtain,0.0875,pajama,0.0553,True,329
+330,13.7500,wool,0.1418,notebook,0.0779,crossword puzzle,0.0675,True,330
+331,13.7917,crossword puzzle,0.1409,laptop,0.0896,notebook,0.0835,True,331
+332,13.8333,crossword puzzle,0.2188,laptop,0.1698,notebook,0.1077,True,332
+333,13.8750,laptop,0.2766,notebook,0.2315,crossword puzzle,0.1184,True,333
+334,13.9167,notebook,0.2930,laptop,0.2232,crossword puzzle,0.0915,True,334
+335,13.9583,notebook,0.2821,crossword puzzle,0.1427,laptop,0.1165,True,335
+336,14.0000,notebook,0.3096,crossword puzzle,0.2254,laptop,0.1174,True,336
+337,14.0417,notebook,0.2848,crossword puzzle,0.2763,laptop,0.0979,True,337
+338,14.0833,notebook,0.3042,crossword puzzle,0.2220,laptop,0.1004,True,338
+339,14.1250,notebook,0.3604,crossword puzzle,0.1563,laptop,0.1028,True,339
+340,14.1667,notebook,0.3953,crossword puzzle,0.1248,laptop,0.1099,True,340
+341,14.2083,notebook,0.3021,crossword puzzle,0.2287,laptop,0.0824,True,341
+342,14.2500,notebook,0.3451,crossword puzzle,0.1622,laptop,0.0846,True,342
+343,14.2917,notebook,0.3687,crossword puzzle,0.1728,laptop,0.1099,True,343
+344,14.3333,notebook,0.3352,crossword puzzle,0.1644,laptop,0.1204,True,344
+345,14.3750,notebook,0.3428,crossword puzzle,0.1558,laptop,0.1253,True,345
+346,14.4167,notebook,0.3908,laptop,0.1614,crossword puzzle,0.1519,True,346
+347,14.4583,notebook,0.3067,crossword puzzle,0.2367,laptop,0.1388,True,347
+348,14.5000,crossword puzzle,0.3273,notebook,0.2681,laptop,0.1130,True,348
+349,14.5417,crossword puzzle,0.2850,notebook,0.2834,laptop,0.1134,True,349
+350,14.5833,notebook,0.2848,crossword puzzle,0.2628,laptop,0.0982,True,350
+351,14.6250,notebook,0.2959,crossword puzzle,0.2388,computer keyboard,0.0932,True,351
+352,14.6667,notebook,0.2895,crossword puzzle,0.2323,laptop,0.0960,True,352
+353,14.7083,notebook,0.3317,crossword puzzle,0.1551,computer keyboard,0.0991,True,353
+354,14.7500,notebook,0.2981,crossword puzzle,0.1815,laptop,0.0976,True,354
+355,14.7917,notebook,0.3731,laptop,0.1228,crossword puzzle,0.0987,True,355
+356,14.8333,notebook,0.3728,laptop,0.1237,crossword puzzle,0.1014,True,356
+357,14.8750,notebook,0.3699,laptop,0.1307,crossword puzzle,0.1103,True,357
+358,14.9167,notebook,0.3486,laptop,0.1307,crossword puzzle,0.1234,True,358
+359,14.9583,notebook,0.3097,crossword puzzle,0.1502,laptop,0.1344,True,359
+360,15.0000,notebook,0.2915,crossword puzzle,0.1799,laptop,0.1202,True,360
+361,15.0417,notebook,0.2870,crossword puzzle,0.1840,laptop,0.1152,True,361
+362,15.0833,notebook,0.3315,laptop,0.1318,crossword puzzle,0.1071,True,362
+363,15.1250,notebook,0.3332,laptop,0.1385,crossword puzzle,0.1211,True,363
+364,15.1667,notebook,0.3875,laptop,0.1762,crossword puzzle,0.0671,True,364
+365,15.2083,notebook,0.4000,laptop,0.1815,crossword puzzle,0.0620,True,365
+366,15.2500,notebook,0.4186,laptop,0.1800,crossword puzzle,0.0529,True,366
+367,15.2917,notebook,0.4123,laptop,0.1663,crossword puzzle,0.0551,True,367
+368,15.3333,notebook,0.4162,laptop,0.1572,crossword puzzle,0.0602,True,368
+369,15.3750,notebook,0.3959,laptop,0.1746,crossword puzzle,0.0497,True,369
+370,15.4167,notebook,0.3706,laptop,0.2023,crossword puzzle,0.0475,True,370
+371,15.4583,notebook,0.2740,laptop,0.1710,computer keyboard,0.0745,True,371
+372,15.5000,notebook,0.2827,laptop,0.1612,computer keyboard,0.0832,True,372
+373,15.5417,notebook,0.2964,laptop,0.1604,computer keyboard,0.0925,True,373
+374,15.5833,notebook,0.2729,laptop,0.1629,crossword puzzle,0.0748,True,374
+375,15.6250,notebook,0.2614,laptop,0.1640,crossword puzzle,0.0750,True,375
+376,15.6667,notebook,0.2614,laptop,0.1459,crossword puzzle,0.0807,True,376
+377,15.7083,notebook,0.2467,laptop,0.1350,crossword puzzle,0.1034,True,377
+378,15.7500,notebook,0.2447,laptop,0.1424,crossword puzzle,0.1074,True,378
+379,15.7917,notebook,0.2283,laptop,0.1435,crossword puzzle,0.1286,True,379
+380,15.8333,notebook,0.2147,crossword puzzle,0.1482,laptop,0.1229,True,380
+381,15.8750,notebook,0.2369,laptop,0.1460,crossword puzzle,0.1121,True,381
+382,15.9167,notebook,0.2623,laptop,0.1183,computer keyboard,0.1055,True,382
+383,15.9583,notebook,0.2519,crossword puzzle,0.1281,computer keyboard,0.1151,True,383
+384,16.0000,notebook,0.2822,computer keyboard,0.1157,laptop,0.1055,True,384
+385,16.0417,notebook,0.2614,crossword puzzle,0.1650,laptop,0.0938,True,385
+386,16.0833,notebook,0.2805,crossword puzzle,0.1568,laptop,0.0966,True,386
+387,16.1250,notebook,0.3110,crossword puzzle,0.1118,laptop,0.0929,True,387
+388,16.1667,notebook,0.2672,crossword puzzle,0.1845,laptop,0.0799,True,388
+389,16.2083,notebook,0.2446,crossword puzzle,0.2243,laptop,0.0760,True,389
+390,16.2500,notebook,0.2679,crossword puzzle,0.1865,laptop,0.0834,True,390
+391,16.2917,notebook,0.2376,crossword puzzle,0.1997,laptop,0.0741,True,391
+392,16.3333,notebook,0.2487,crossword puzzle,0.1884,laptop,0.0721,True,392
+393,16.3750,notebook,0.2777,crossword puzzle,0.1508,laptop,0.0854,True,393
+394,16.4167,notebook,0.2989,crossword puzzle,0.1263,laptop,0.0879,True,394
+395,16.4583,notebook,0.2602,crossword puzzle,0.1478,computer keyboard,0.0805,True,395
+396,16.5000,notebook,0.2613,crossword puzzle,0.1412,computer keyboard,0.0899,True,396
+397,16.5417,notebook,0.2737,crossword puzzle,0.1336,laptop,0.0862,True,397
+398,16.5833,notebook,0.2681,crossword puzzle,0.1213,laptop,0.0848,True,398
+399,16.6250,notebook,0.2772,crossword puzzle,0.1056,laptop,0.0915,True,399
+400,16.6667,notebook,0.2990,laptop,0.1002,computer keyboard,0.0795,True,400
+401,16.7083,notebook,0.2867,laptop,0.0978,computer keyboard,0.0883,True,401
+402,16.7500,notebook,0.2905,laptop,0.0965,computer keyboard,0.0853,True,402
+403,16.7917,notebook,0.2944,laptop,0.1004,computer keyboard,0.0850,True,403
+404,16.8333,notebook,0.2827,laptop,0.0907,computer keyboard,0.0863,True,404
+405,16.8750,notebook,0.2697,computer keyboard,0.0899,crossword puzzle,0.0805,True,405
+406,16.9167,notebook,0.2799,computer keyboard,0.1002,laptop,0.0744,True,406
+407,16.9583,notebook,0.2807,computer keyboard,0.1005,laptop,0.0769,True,407
+408,17.0000,notebook,0.3047,computer keyboard,0.0805,laptop,0.0792,True,408
+409,17.0417,notebook,0.2999,computer keyboard,0.0816,laptop,0.0777,True,409
+410,17.0833,notebook,0.3298,laptop,0.0796,computer keyboard,0.0757,True,410
+411,17.1250,notebook,0.3218,computer keyboard,0.0854,laptop,0.0779,True,411
+412,17.1667,notebook,0.3473,laptop,0.0864,computer keyboard,0.0804,True,412
+413,17.2083,notebook,0.3426,computer keyboard,0.0835,laptop,0.0821,True,413
+414,17.2500,notebook,0.3435,computer keyboard,0.0856,laptop,0.0823,True,414
+415,17.2917,notebook,0.3383,computer keyboard,0.0833,laptop,0.0799,True,415
+416,17.3333,notebook,0.3305,computer keyboard,0.0869,laptop,0.0797,True,416
+417,17.3750,notebook,0.3295,computer keyboard,0.0870,laptop,0.0801,True,417
+418,17.4167,notebook,0.3372,computer keyboard,0.0976,laptop,0.0830,True,418
+419,17.4583,notebook,0.3289,computer keyboard,0.1042,laptop,0.0941,True,419
+420,17.5000,notebook,0.3288,computer keyboard,0.1010,laptop,0.0858,True,420
+421,17.5417,notebook,0.3319,computer keyboard,0.0951,laptop,0.0857,True,421
+422,17.5833,notebook,0.3370,computer keyboard,0.0965,laptop,0.0857,True,422
+423,17.6250,notebook,0.3327,computer keyboard,0.0978,laptop,0.0817,True,423
+424,17.6667,notebook,0.3438,laptop,0.0869,computer keyboard,0.0830,True,424
+425,17.7083,notebook,0.3244,computer keyboard,0.0931,laptop,0.0739,True,425
+426,17.7500,notebook,0.3286,computer keyboard,0.0919,laptop,0.0731,True,426
+427,17.7917,notebook,0.3230,computer keyboard,0.0908,laptop,0.0719,True,427
+428,17.8333,notebook,0.3259,computer keyboard,0.0912,laptop,0.0726,True,428
+429,17.8750,notebook,0.3104,computer keyboard,0.0880,laptop,0.0660,True,429
+430,17.9167,notebook,0.3260,computer keyboard,0.0864,laptop,0.0726,True,430
+431,17.9583,notebook,0.3273,computer keyboard,0.0864,laptop,0.0723,True,431
+432,18.0000,notebook,0.3407,computer keyboard,0.0855,laptop,0.0777,True,432
+433,18.0417,notebook,0.3159,crossword puzzle,0.1191,laptop,0.0997,True,433
+434,18.0833,notebook,0.3014,crossword puzzle,0.1810,laptop,0.1240,True,434
+435,18.1250,notebook,0.2200,crossword puzzle,0.1710,laptop,0.1398,True,435
+436,18.1667,crossword puzzle,0.1743,laptop,0.1375,notebook,0.1116,True,436
+437,18.2083,crossword puzzle,0.1387,laptop,0.0999,notebook,0.0670,True,437
+438,18.2500,wool,0.1192,shower curtain,0.0778,pajama,0.0723,True,438
+439,18.2917,wool,0.1150,pajama,0.1140,bath towel,0.0837,True,439
+440,18.3333,window shade,0.0963,wool,0.0951,pajama,0.0858,True,440
+441,18.3750,window shade,0.4324,pajama,0.0618,window screen,0.0341,True,441
+442,18.4167,window shade,0.4691,window screen,0.0592,pajama,0.0296,True,442
+443,18.4583,window shade,0.3597,shoji,0.0974,window screen,0.0925,True,443
+444,18.5000,window shade,0.3499,shoji,0.1458,window screen,0.0757,True,444
+445,18.5417,window shade,0.3646,shoji,0.1278,window screen,0.0713,True,445
+446,18.5833,window shade,0.3665,shoji,0.1257,window screen,0.0724,True,446
+447,18.6250,window shade,0.3542,shoji,0.1361,window screen,0.0694,True,447
+448,18.6667,window shade,0.3636,shoji,0.1329,window screen,0.0664,True,448
+449,18.7083,window shade,0.3616,shoji,0.1352,window screen,0.0673,True,449
+450,18.7500,window shade,0.3622,shoji,0.1320,window screen,0.0617,True,450
+451,18.7917,window shade,0.3732,shoji,0.1295,window screen,0.0595,True,451
+452,18.8333,window shade,0.3778,shoji,0.1261,window screen,0.0567,True,452
+453,18.8750,window shade,0.3848,shoji,0.1247,window screen,0.0551,True,453
+454,18.9167,window shade,0.3855,shoji,0.1213,window screen,0.0536,True,454
+455,18.9583,window shade,0.3937,shoji,0.1132,window screen,0.0509,True,455
+456,19.0000,window shade,0.3770,shoji,0.1076,window screen,0.0512,True,456
+457,19.0417,window shade,0.3752,shoji,0.1081,window screen,0.0511,True,457
+458,19.0833,window shade,0.3658,shoji,0.1092,window screen,0.0531,True,458
+459,19.1250,window shade,0.3607,shoji,0.1126,window screen,0.0503,True,459
+460,19.1667,window shade,0.3484,shoji,0.1191,window screen,0.0499,True,460
+461,19.2083,window shade,0.3629,shoji,0.1195,window screen,0.0499,True,461
+462,19.2500,window shade,0.3523,shoji,0.1191,window screen,0.0498,True,462
+463,19.2917,window shade,0.3625,shoji,0.1197,window screen,0.0491,True,463
+464,19.3333,window shade,0.3630,shoji,0.1188,window screen,0.0496,True,464
+465,19.3750,window shade,0.3783,shoji,0.1168,window screen,0.0503,True,465
+466,19.4167,window shade,0.3764,shoji,0.1169,window screen,0.0494,True,466
+467,19.4583,window shade,0.3814,shoji,0.1096,window screen,0.0504,True,467
+468,19.5000,window shade,0.3778,shoji,0.1098,window screen,0.0503,True,468
+469,19.5417,window shade,0.3706,shoji,0.0996,window screen,0.0421,True,469
+470,19.5833,window shade,0.3715,shoji,0.0869,window screen,0.0376,True,470
+471,19.6250,window shade,0.4032,shoji,0.0736,window screen,0.0421,True,471
+472,19.6667,window shade,0.3990,shoji,0.0741,window screen,0.0473,True,472
+473,19.7083,window shade,0.4101,shoji,0.0681,window screen,0.0455,True,473
+474,19.7500,window shade,0.4102,shoji,0.0721,window screen,0.0470,True,474
+475,19.7917,window shade,0.4198,shoji,0.0560,window screen,0.0451,True,475
+476,19.8333,window shade,0.4233,shoji,0.0528,window screen,0.0442,True,476
+477,19.8750,window shade,0.4235,shoji,0.0449,window screen,0.0364,True,477
+478,19.9167,window shade,0.4276,shoji,0.0452,window screen,0.0363,True,478
+479,19.9583,window shade,0.4386,shoji,0.0411,window screen,0.0405,True,479
+480,20.0000,window shade,0.4299,window screen,0.0395,shoji,0.0395,True,480
+481,20.0417,window shade,0.4249,window screen,0.0381,shoji,0.0376,True,481
+482,20.0833,window shade,0.4190,shoji,0.0378,window screen,0.0375,True,482
+483,20.1250,window shade,0.4146,window screen,0.0391,shoji,0.0380,True,483
+484,20.1667,window shade,0.4252,window screen,0.0411,jean,0.0388,True,484
+485,20.2083,window shade,0.4489,window screen,0.0449,shoji,0.0392,True,485
+486,20.2500,window shade,0.4182,window screen,0.0458,shoji,0.0445,True,486
+487,20.2917,window shade,0.4115,window screen,0.0481,shoji,0.0412,True,487
+488,20.3333,window shade,0.4164,window screen,0.0488,shoji,0.0432,True,488
+489,20.3750,window shade,0.4336,shoji,0.0517,window screen,0.0428,True,489
+490,20.4167,window shade,0.3978,shoji,0.0552,jean,0.0508,True,490
+491,20.4583,window shade,0.4009,shoji,0.0593,jean,0.0574,True,491
+492,20.5000,window shade,0.4267,jean,0.0628,shoji,0.0547,True,492
+493,20.5417,window shade,0.4331,jean,0.0603,shoji,0.0560,True,493
+494,20.5833,window shade,0.4391,jean,0.0587,shoji,0.0544,True,494
+495,20.6250,window shade,0.4263,shoji,0.0558,jean,0.0495,True,495
+496,20.6667,window shade,0.4192,shoji,0.0581,jean,0.0485,True,496
+497,20.7083,window shade,0.4196,shoji,0.0542,jean,0.0415,True,497
+498,20.7500,window shade,0.4150,shoji,0.0526,jean,0.0407,True,498
+499,20.7917,window shade,0.4044,shoji,0.0521,jean,0.0440,True,499
+500,20.8333,window shade,0.3901,shoji,0.0520,jean,0.0479,True,500
+501,20.8750,window shade,0.3931,shoji,0.0574,jean,0.0409,True,501
+502,20.9167,window shade,0.3898,shoji,0.0589,jean,0.0386,True,502
+503,20.9583,window shade,0.3966,shoji,0.0649,jean,0.0398,True,503
+504,21.0000,window shade,0.4189,shoji,0.0634,jean,0.0338,True,504
+505,21.0417,window shade,0.4152,shoji,0.0647,sliding door,0.0348,True,505
+506,21.0833,window shade,0.4091,shoji,0.0703,sliding door,0.0336,True,506
+507,21.1250,window shade,0.4089,shoji,0.0745,sliding door,0.0338,True,507
+508,21.1667,window shade,0.4471,shoji,0.0678,sliding door,0.0327,True,508
+509,21.2083,window shade,0.4373,shoji,0.0768,sliding door,0.0346,True,509
+510,21.2500,window shade,0.4411,shoji,0.0684,jean,0.0340,True,510
+511,21.2917,window shade,0.4352,shoji,0.0666,jean,0.0402,True,511
+512,21.3333,window shade,0.4342,shoji,0.0667,jean,0.0384,True,512
+513,21.3750,window shade,0.4097,shoji,0.0675,jean,0.0418,True,513
+514,21.4167,window shade,0.3850,shoji,0.0707,jean,0.0428,True,514
+515,21.4583,window shade,0.3712,shoji,0.0711,jean,0.0420,True,515
+516,21.5000,window shade,0.3997,shoji,0.0753,jean,0.0377,True,516
+517,21.5417,window shade,0.4164,shoji,0.0741,jean,0.0392,True,517
+518,21.5833,window shade,0.4147,shoji,0.0762,jean,0.0378,True,518
+519,21.6250,window shade,0.4016,shoji,0.0736,jean,0.0409,True,519
+520,21.6667,window shade,0.3998,shoji,0.0702,jean,0.0417,True,520
+521,21.7083,window shade,0.4114,shoji,0.0685,jean,0.0375,True,521
+522,21.7500,window shade,0.4269,shoji,0.0683,jean,0.0353,True,522
+523,21.7917,window shade,0.4379,shoji,0.0736,window screen,0.0340,True,523
+524,21.8333,window shade,0.4363,shoji,0.0738,window screen,0.0346,True,524
+525,21.8750,window shade,0.4464,shoji,0.0738,window screen,0.0345,True,525
+526,21.9167,window shade,0.4393,shoji,0.0760,window screen,0.0348,True,526
+527,21.9583,window shade,0.4297,shoji,0.0776,window screen,0.0364,True,527
+528,22.0000,window shade,0.4207,shoji,0.0781,window screen,0.0339,True,528
+529,22.0417,window shade,0.4335,shoji,0.0758,window screen,0.0357,True,529
+530,22.0833,window shade,0.4100,shoji,0.0809,window screen,0.0355,True,530
+531,22.1250,window shade,0.4130,shoji,0.0758,window screen,0.0344,True,531
+532,22.1667,window shade,0.4123,shoji,0.0743,window screen,0.0336,True,532
+533,22.2083,window shade,0.4139,shoji,0.0713,window screen,0.0342,True,533
+534,22.2500,window shade,0.4107,shoji,0.0694,window screen,0.0341,True,534
+535,22.2917,window shade,0.4116,shoji,0.0719,window screen,0.0328,True,535
+536,22.3333,window shade,0.4181,shoji,0.0697,window screen,0.0323,True,536
+537,22.3750,window shade,0.4179,shoji,0.0654,sliding door,0.0329,True,537
+538,22.4167,window shade,0.4173,shoji,0.0668,sliding door,0.0344,True,538
+539,22.4583,window shade,0.4195,shoji,0.0677,window screen,0.0334,True,539
+540,22.5000,window shade,0.4235,shoji,0.0613,window screen,0.0323,True,540
+541,22.5417,window shade,0.4235,shoji,0.0630,window screen,0.0343,True,541
+542,22.5833,window shade,0.4232,shoji,0.0615,window screen,0.0406,True,542
+543,22.6250,window shade,0.4409,window screen,0.0720,shoji,0.0529,True,543
+544,22.6667,window shade,0.4120,window screen,0.0713,shoji,0.0616,True,544
+545,22.7083,window shade,0.4171,window screen,0.0749,shoji,0.0634,True,545
+546,22.7500,window shade,0.3927,window screen,0.0762,shoji,0.0636,True,546
+547,22.7917,window shade,0.3980,shoji,0.0601,window screen,0.0566,True,547
+548,22.8333,window shade,0.3522,shoji,0.0772,window screen,0.0433,True,548
+549,22.8750,window shade,0.3970,shoji,0.0808,dining table,0.0462,True,549
+550,22.9167,window shade,0.3916,shoji,0.0758,dining table,0.0551,True,550
+551,22.9583,window shade,0.2742,shoji,0.0777,dining table,0.0714,True,551
+552,23.0000,window shade,0.3279,dining table,0.0799,shoji,0.0691,True,552
+553,23.0417,window shade,0.3539,dining table,0.0728,shoji,0.0625,True,553
+554,23.0833,window shade,0.3529,dining table,0.0969,shoji,0.0553,True,554
+555,23.1250,window shade,0.3577,dining table,0.0966,shoji,0.0545,True,555
+556,23.1667,window shade,0.3548,dining table,0.1176,shoji,0.0564,True,556
+557,23.2083,window shade,0.3705,dining table,0.1196,shoji,0.0547,True,557
+558,23.2500,window shade,0.3823,dining table,0.1331,shoji,0.0475,True,558
+559,23.2917,window shade,0.3637,dining table,0.1635,shoji,0.0485,True,559
+560,23.3333,window shade,0.3509,dining table,0.1779,shoji,0.0497,True,560
+561,23.3750,window shade,0.4203,dining table,0.1609,shoji,0.0456,True,561
+562,23.4167,window shade,0.4797,dining table,0.1571,shoji,0.0450,True,562
+563,23.4583,window shade,0.4197,dining table,0.2057,shoji,0.0405,True,563
+564,23.5000,window shade,0.3838,dining table,0.1701,shoji,0.0431,True,564
+565,23.5417,window shade,0.3826,dining table,0.1712,shoji,0.0423,True,565
+566,23.5833,window shade,0.3784,dining table,0.1724,shoji,0.0421,True,566
+567,23.6250,window shade,0.3757,dining table,0.1724,shoji,0.0397,True,567
+568,23.6667,window shade,0.3711,dining table,0.1717,shoji,0.0446,True,568
+569,23.7083,window shade,0.3849,dining table,0.1681,shoji,0.0404,True,569
+570,23.7500,window shade,0.3822,dining table,0.1706,shoji,0.0406,True,570
+571,23.7917,window shade,0.3750,dining table,0.1682,shoji,0.0424,True,571
+572,23.8333,window shade,0.3702,dining table,0.1715,shoji,0.0418,True,572
+573,23.8750,window shade,0.3807,dining table,0.1720,shoji,0.0410,True,573
+574,23.9167,window shade,0.3786,dining table,0.1668,shoji,0.0424,True,574
+575,23.9583,window shade,0.3916,dining table,0.1694,shoji,0.0389,True,575
+576,24.0000,window shade,0.4010,dining table,0.1610,shoji,0.0402,True,576
+577,24.0417,window shade,0.3763,dining table,0.1985,shoji,0.0489,True,577
+578,24.0833,window shade,0.4163,dining table,0.1836,shoji,0.0493,True,578
+579,24.1250,window shade,0.4298,dining table,0.1739,shoji,0.0441,True,579
+580,24.1667,window shade,0.4293,dining table,0.1870,shoji,0.0416,True,580
+581,24.2083,window shade,0.4098,dining table,0.1950,shoji,0.0372,True,581
+582,24.2500,window shade,0.4092,dining table,0.1891,shoji,0.0366,True,582
+583,24.2917,window shade,0.4442,dining table,0.1286,shoji,0.0354,True,583
+584,24.3333,window shade,0.4589,dining table,0.1123,shoji,0.0351,True,584
+585,24.3750,window shade,0.4944,dining table,0.0767,shoji,0.0331,True,585
+586,24.4167,window shade,0.5032,dining table,0.0720,shoji,0.0339,True,586
+587,24.4583,window shade,0.4971,dining table,0.0757,shoji,0.0338,True,587
+588,24.5000,window shade,0.4994,dining table,0.0777,shoji,0.0328,True,588
+589,24.5417,window shade,0.4955,dining table,0.0782,shoji,0.0333,True,589
+590,24.5833,window shade,0.4940,dining table,0.0799,shoji,0.0348,True,590
+591,24.6250,window shade,0.4890,dining table,0.0750,shoji,0.0359,True,591
+592,24.6667,window shade,0.4845,dining table,0.0765,shoji,0.0352,True,592
+593,24.7083,window shade,0.4841,dining table,0.0782,shoji,0.0354,True,593
+594,24.7500,window shade,0.4943,dining table,0.0745,shoji,0.0325,True,594
+595,24.7917,window shade,0.4957,dining table,0.0740,shoji,0.0332,True,595
+596,24.8333,window shade,0.4940,dining table,0.0712,shoji,0.0343,True,596
+597,24.8750,window shade,0.4950,dining table,0.0725,shoji,0.0373,True,597
+598,24.9167,window shade,0.4952,dining table,0.0709,shoji,0.0375,True,598
+599,24.9583,window shade,0.4986,dining table,0.0699,shoji,0.0362,True,599
+600,25.0000,window shade,0.5008,dining table,0.0676,shoji,0.0362,True,600
+601,25.0417,window shade,0.4876,dining table,0.0719,shoji,0.0384,True,601
+602,25.0833,window shade,0.4903,dining table,0.0727,shoji,0.0389,True,602
+603,25.1250,window shade,0.4897,dining table,0.0688,shoji,0.0381,True,603
+604,25.1667,window shade,0.4946,dining table,0.0722,shoji,0.0367,True,604
+605,25.2083,window shade,0.4982,dining table,0.0739,shoji,0.0363,True,605
+606,25.2500,window shade,0.4911,dining table,0.0784,shoji,0.0355,True,606
+607,25.2917,window shade,0.4889,dining table,0.0753,shoji,0.0366,True,607
+608,25.3333,window shade,0.4869,dining table,0.0768,shoji,0.0368,True,608
+609,25.3750,window shade,0.4888,dining table,0.0711,shoji,0.0364,True,609
+610,25.4167,window shade,0.4984,dining table,0.0683,shoji,0.0362,True,610
+611,25.4583,window shade,0.4970,dining table,0.0694,shoji,0.0370,True,611
+612,25.5000,window shade,0.4977,dining table,0.0676,shoji,0.0368,True,612
+613,25.5417,window shade,0.5094,dining table,0.0623,shoji,0.0361,True,613
+614,25.5833,window shade,0.5080,dining table,0.0661,shoji,0.0340,True,614
+615,25.6250,window shade,0.5057,dining table,0.0737,shoji,0.0322,True,615
+616,25.6667,window shade,0.5012,dining table,0.0746,shoji,0.0323,True,616
+617,25.7083,window shade,0.4979,dining table,0.0749,shoji,0.0330,True,617
+618,25.7500,window shade,0.4955,dining table,0.0782,shoji,0.0338,True,618
+619,25.7917,window shade,0.4955,dining table,0.0799,shoji,0.0335,True,619
+620,25.8333,window shade,0.4975,dining table,0.0806,shoji,0.0343,True,620
+621,25.8750,window shade,0.4958,dining table,0.0790,shoji,0.0347,True,621
+622,25.9167,window shade,0.4994,dining table,0.0836,shoji,0.0351,True,622
+623,25.9583,window shade,0.5043,dining table,0.0768,shoji,0.0331,True,623
+624,26.0000,window shade,0.5035,dining table,0.0783,shoji,0.0340,True,624
+625,26.0417,window shade,0.5004,dining table,0.0723,shoji,0.0348,True,625
+626,26.0833,window shade,0.4994,dining table,0.0745,shoji,0.0337,True,626
+627,26.1250,window shade,0.5039,dining table,0.0693,shoji,0.0330,True,627
+628,26.1667,window shade,0.5107,dining table,0.0706,shoji,0.0326,True,628
+629,26.2083,window shade,0.5065,dining table,0.0728,shoji,0.0320,True,629
+630,26.2500,window shade,0.5126,dining table,0.0703,shoji,0.0328,True,630
+631,26.2917,window shade,0.5161,dining table,0.0664,shoji,0.0327,True,631
+632,26.3333,window shade,0.5066,dining table,0.0726,shoji,0.0330,True,632
+633,26.3750,window shade,0.5099,dining table,0.0729,shoji,0.0342,True,633
+634,26.4167,window shade,0.5051,dining table,0.0751,shoji,0.0345,True,634
+635,26.4583,window shade,0.5118,dining table,0.0753,shoji,0.0343,True,635
+636,26.5000,window shade,0.5092,dining table,0.0734,shoji,0.0349,True,636
+637,26.5417,window shade,0.5103,dining table,0.0714,shoji,0.0365,True,637
+638,26.5833,window shade,0.5047,dining table,0.0722,shoji,0.0374,True,638
+639,26.6250,window shade,0.5069,dining table,0.0712,shoji,0.0381,True,639
+640,26.6667,window shade,0.4958,dining table,0.0751,shoji,0.0399,True,640
+641,26.7083,window shade,0.4972,dining table,0.0740,shoji,0.0386,True,641
+642,26.7500,window shade,0.5017,dining table,0.0712,shoji,0.0382,True,642
+643,26.7917,window shade,0.5003,dining table,0.0737,shoji,0.0391,True,643
+644,26.8333,window shade,0.4534,dining table,0.0789,shoji,0.0485,True,644
+645,26.8750,window shade,0.3508,shoji,0.0976,dining table,0.0720,True,645
+646,26.9167,window shade,0.3593,shoji,0.1046,dining table,0.0623,True,646
+647,26.9583,window shade,0.2491,shoji,0.1652,bookcase,0.0518,True,647
+648,27.0000,window shade,0.2014,shoji,0.1707,dining table,0.0617,True,648
+649,27.0417,window shade,0.2186,shoji,0.1570,dining table,0.0740,True,649
+650,27.0833,window shade,0.2468,shoji,0.1477,dining table,0.0819,True,650
+651,27.1250,window shade,0.1834,shoji,0.1266,dining table,0.1027,True,651
+652,27.1667,window shade,0.2261,shoji,0.1312,dining table,0.1005,True,652
+653,27.2083,dining table,0.1647,window shade,0.1262,shoji,0.1195,True,653
+654,27.2500,dining table,0.2856,window shade,0.1226,restaurant,0.0918,True,654
+655,27.2917,dining table,0.3497,shoji,0.1011,window shade,0.0717,True,655
+656,27.3333,dining table,0.3804,window shade,0.0753,shoji,0.0627,True,656
+657,27.3750,dining table,0.3246,window shade,0.1076,shoji,0.0711,True,657
+658,27.4167,dining table,0.2984,window shade,0.0525,shoji,0.0489,True,658
+659,27.4583,theater curtain,0.0509,prayer rug,0.0283,four-poster,0.0239,True,659

@@ -1,0 +1,9 @@
+model,odcinek,klasa,start_odcinka_klatka,N,pierwsza_poprawna_klatka,od_startu_odcinka_ms,opoznienie_vs_N1_klatki,opoznienie_vs_N1_ms
+ResNet-50,2,computer keyboard,156,1,,,,
+ResNet-50,2,computer keyboard,156,2,,,,
+ResNet-50,2,computer keyboard,156,4,,,,
+ResNet-50,2,computer keyboard,156,8,,,,
+MobileNetV3-Large,2,computer keyboard,156,1,,,,
+MobileNetV3-Large,2,computer keyboard,156,2,,,,
+MobileNetV3-Large,2,computer keyboard,156,4,,,,
+MobileNetV3-Large,2,computer keyboard,156,8,,,,

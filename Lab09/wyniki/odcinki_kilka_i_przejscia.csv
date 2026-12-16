@@ -1,0 +1,7 @@
+odcinek,przedzial_s,typ,klasy_w_kadrze,model,klatki,top1_z_klas_w_kadrze,zmiany_etykiety,najczestsze_top1
+1,"[5, 6.5)",przejscie,—,ResNet-50,36,0,5,cardigan (18); mousetrap (14); potter's wheel (4)
+1,"[5, 6.5)",przejscie,—,MobileNetV3-Large,36,0,0,crossword puzzle (36)
+3,"[11.5, 12.5)",przejscie,—,ResNet-50,24,0,0,notebook (24)
+3,"[11.5, 12.5)",przejscie,—,MobileNetV3-Large,24,0,0,window shade (24)
+4,"[12.5, 18)",kilka,coffee mug; computer keyboard,ResNet-50,132,0,6,notebook (124); window screen (5); pajama (2); window shade (1)
+4,"[12.5, 18)",kilka,coffee mug; computer keyboard,MobileNetV3-Large,132,0,9,notebook (115); window shade (9); crossword puzzle (4); wool (2)

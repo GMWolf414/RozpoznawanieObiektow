@@ -1,0 +1,9 @@
+model,N,klatki_rozne_od_N1,%_rozne_od_N1
+ResNet-50,1,0,0.0
+ResNet-50,2,19,2.9
+ResNet-50,4,46,7.0
+ResNet-50,8,61,9.2
+MobileNetV3-Large,1,0,0.0
+MobileNetV3-Large,2,23,3.5
+MobileNetV3-Large,4,62,9.4
+MobileNetV3-Large,8,93,14.1

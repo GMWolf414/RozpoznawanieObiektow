@@ -1,0 +1,661 @@
+klatka,czas_s,odcinek,typ,ref,ResNet-50,ResNet-50_prob,ResNet-50_top3,MobileNetV3-Large,MobileNetV3-Large_prob,MobileNetV3-Large_top3
+0,0.0000,0.0000,jeden,coffee mug,matchstick,0.0378,matchstick | nematode | lighter,matchstick,0.0423,matchstick | digital clock | spotlight
+1,0.0417,0.0000,jeden,coffee mug,shoji,0.0578,shoji | dining table | desk,dining table,0.0597,dining table | window shade | four-poster
+2,0.0833,0.0000,jeden,coffee mug,shoji,0.0998,shoji | dining table | window shade,dining table,0.2783,dining table | window shade | shoji
+3,0.1250,0.0000,jeden,coffee mug,shoji,0.1173,shoji | window shade | dining table,dining table,0.3456,dining table | window shade | restaurant
+4,0.1667,0.0000,jeden,coffee mug,window shade,0.0965,window shade | shoji | dining table,dining table,0.2330,dining table | window shade | shoji
+5,0.2083,0.0000,jeden,coffee mug,window shade,0.1527,window shade | dining table | shoji,window shade,0.1967,window shade | dining table | shoji
+6,0.2500,0.0000,jeden,coffee mug,shoji,0.0900,shoji | window shade | dining table,window shade,0.2653,window shade | dining table | shoji
+7,0.2917,0.0000,jeden,coffee mug,shoji,0.0814,shoji | window shade | dining table,window shade,0.2833,window shade | dining table | shoji
+8,0.3333,0.0000,jeden,coffee mug,window shade,0.0837,window shade | shoji | dining table,window shade,0.2940,window shade | dining table | shoji
+9,0.3750,0.0000,jeden,coffee mug,shoji,0.0836,shoji | window shade | dining table,window shade,0.3477,window shade | dining table | shoji
+10,0.4167,0.0000,jeden,coffee mug,shoji,0.0907,shoji | window shade | dining table,window shade,0.3595,window shade | dining table | shoji
+11,0.4583,0.0000,jeden,coffee mug,window shade,0.1214,window shade | dining table | shoji,window shade,0.3777,window shade | dining table | shoji
+12,0.5000,0.0000,jeden,coffee mug,window shade,0.1206,window shade | dining table | shoji,window shade,0.3754,window shade | dining table | shoji
+13,0.5417,0.0000,jeden,coffee mug,window shade,0.1206,window shade | dining table | shoji,window shade,0.3815,window shade | dining table | shoji
+14,0.5833,0.0000,jeden,coffee mug,window shade,0.1235,window shade | dining table | shoji,window shade,0.3836,window shade | dining table | shoji
+15,0.6250,0.0000,jeden,coffee mug,window shade,0.1224,window shade | dining table | shoji,window shade,0.3865,window shade | dining table | shoji
+16,0.6667,0.0000,jeden,coffee mug,window shade,0.1215,window shade | dining table | shoji,window shade,0.3808,window shade | dining table | shoji
+17,0.7083,0.0000,jeden,coffee mug,window shade,0.1252,window shade | dining table | shoji,window shade,0.3925,window shade | dining table | shoji
+18,0.7500,0.0000,jeden,coffee mug,window shade,0.1206,window shade | dining table | shoji,window shade,0.3904,window shade | dining table | shoji
+19,0.7917,0.0000,jeden,coffee mug,window shade,0.1236,window shade | dining table | shoji,window shade,0.4060,window shade | dining table | shoji
+20,0.8333,0.0000,jeden,coffee mug,window shade,0.1239,window shade | dining table | shoji,window shade,0.4114,window shade | dining table | shoji
+21,0.8750,0.0000,jeden,coffee mug,window shade,0.1231,window shade | dining table | shoji,window shade,0.3939,window shade | dining table | shoji
+22,0.9167,0.0000,jeden,coffee mug,window shade,0.1222,window shade | dining table | shoji,window shade,0.3919,window shade | dining table | shoji
+23,0.9583,0.0000,jeden,coffee mug,window shade,0.1218,window shade | dining table | shoji,window shade,0.3914,window shade | dining table | shoji
+24,1.0000,0.0000,jeden,coffee mug,window shade,0.1238,window shade | dining table | shoji,window shade,0.3941,window shade | dining table | shoji
+25,1.0417,0.0000,jeden,coffee mug,window shade,0.1127,window shade | dining table | desk,window shade,0.4120,window shade | dining table | washbasin
+26,1.0833,0.0000,jeden,coffee mug,window shade,0.1112,window shade | dining table | desk,window shade,0.3364,window shade | dining table | shoji
+27,1.1250,0.0000,jeden,coffee mug,window shade,0.1160,window shade | dining table | desk,window shade,0.3425,window shade | dining table | shoji
+28,1.1667,0.0000,jeden,coffee mug,window shade,0.1098,window shade | dining table | desk,window shade,0.3362,window shade | dining table | restaurant
+29,1.2083,0.0000,jeden,coffee mug,window shade,0.1082,window shade | dining table | desk,window shade,0.3007,window shade | dining table | restaurant
+30,1.2500,0.0000,jeden,coffee mug,window shade,0.1078,window shade | dining table | desk,window shade,0.2981,window shade | dining table | restaurant
+31,1.2917,0.0000,jeden,coffee mug,window shade,0.1064,window shade | dining table | desk,window shade,0.3403,window shade | dining table | restaurant
+32,1.3333,0.0000,jeden,coffee mug,window shade,0.1133,window shade | dining table | desk,window shade,0.3576,window shade | dining table | restaurant
+33,1.3750,0.0000,jeden,coffee mug,window shade,0.1281,window shade | dining table | desk,window shade,0.3480,window shade | dining table | restaurant
+34,1.4167,0.0000,jeden,coffee mug,window shade,0.1616,window shade | dining table | desk,window shade,0.3501,window shade | dining table | restaurant
+35,1.4583,0.0000,jeden,coffee mug,window shade,0.1665,window shade | dining table | desk,window shade,0.3522,window shade | dining table | restaurant
+36,1.5000,0.0000,jeden,coffee mug,window shade,0.1761,window shade | dining table | desk,window shade,0.3515,window shade | dining table | restaurant
+37,1.5417,0.0000,jeden,coffee mug,window shade,0.1731,window shade | dining table | desk,window shade,0.3545,window shade | dining table | restaurant
+38,1.5833,0.0000,jeden,coffee mug,window shade,0.1721,window shade | dining table | desk,window shade,0.3569,window shade | dining table | restaurant
+39,1.6250,0.0000,jeden,coffee mug,window shade,0.1757,window shade | dining table | desk,window shade,0.3501,window shade | dining table | restaurant
+40,1.6667,0.0000,jeden,coffee mug,window shade,0.1735,window shade | dining table | desk,window shade,0.3499,window shade | dining table | restaurant
+41,1.7083,0.0000,jeden,coffee mug,window shade,0.1683,window shade | dining table | desk,window shade,0.3512,window shade | dining table | restaurant
+42,1.7500,0.0000,jeden,coffee mug,window shade,0.1673,window shade | dining table | desk,window shade,0.3466,window shade | dining table | restaurant
+43,1.7917,0.0000,jeden,coffee mug,window shade,0.1652,window shade | dining table | desk,window shade,0.3512,window shade | dining table | restaurant
+44,1.8333,0.0000,jeden,coffee mug,window shade,0.1672,window shade | dining table | desk,window shade,0.3486,window shade | dining table | restaurant
+45,1.8750,0.0000,jeden,coffee mug,window shade,0.1670,window shade | dining table | desk,window shade,0.3566,window shade | dining table | restaurant
+46,1.9167,0.0000,jeden,coffee mug,window shade,0.1642,window shade | dining table | desk,window shade,0.3663,window shade | dining table | restaurant
+47,1.9583,0.0000,jeden,coffee mug,window shade,0.1684,window shade | dining table | desk,window shade,0.3646,window shade | dining table | restaurant
+48,2.0000,0.0000,jeden,coffee mug,window shade,0.1636,window shade | dining table | desk,window shade,0.3653,window shade | dining table | restaurant
+49,2.0417,0.0000,jeden,coffee mug,window shade,0.1606,window shade | dining table | desk,window shade,0.3798,window shade | dining table | restaurant
+50,2.0833,0.0000,jeden,coffee mug,window shade,0.1606,window shade | dining table | desk,window shade,0.3798,window shade | dining table | restaurant
+51,2.1250,0.0000,jeden,coffee mug,window shade,0.1613,window shade | dining table | desk,window shade,0.3791,window shade | dining table | restaurant
+52,2.1667,0.0000,jeden,coffee mug,window shade,0.1569,window shade | dining table | desk,window shade,0.3696,window shade | dining table | restaurant
+53,2.2083,0.0000,jeden,coffee mug,window shade,0.1587,window shade | dining table | desk,window shade,0.3715,window shade | dining table | restaurant
+54,2.2500,0.0000,jeden,coffee mug,window shade,0.1556,window shade | dining table | desk,window shade,0.3600,window shade | dining table | restaurant
+55,2.2917,0.0000,jeden,coffee mug,window shade,0.1521,window shade | dining table | desk,window shade,0.3517,window shade | dining table | restaurant
+56,2.3333,0.0000,jeden,coffee mug,window shade,0.1572,window shade | dining table | desk,window shade,0.3322,window shade | dining table | restaurant
+57,2.3750,0.0000,jeden,coffee mug,window shade,0.1447,window shade | dining table | desk,window shade,0.3143,window shade | dining table | restaurant
+58,2.4167,0.0000,jeden,coffee mug,window shade,0.1518,window shade | dining table | desk,window shade,0.3076,window shade | dining table | restaurant
+59,2.4583,0.0000,jeden,coffee mug,window shade,0.1456,window shade | dining table | desk,window shade,0.3226,window shade | dining table | restaurant
+60,2.5000,0.0000,jeden,coffee mug,window shade,0.1388,window shade | dining table | desk,window shade,0.3227,window shade | dining table | restaurant
+61,2.5417,0.0000,jeden,coffee mug,window shade,0.1404,window shade | dining table | desk,window shade,0.3109,window shade | dining table | restaurant
+62,2.5833,0.0000,jeden,coffee mug,window shade,0.1418,window shade | dining table | desk,window shade,0.3052,window shade | dining table | restaurant
+63,2.6250,0.0000,jeden,coffee mug,window shade,0.1479,window shade | dining table | desk,dining table,0.3074,dining table | window shade | restaurant
+64,2.6667,0.0000,jeden,coffee mug,window shade,0.1507,window shade | dining table | desk,window shade,0.3156,window shade | dining table | restaurant
+65,2.7083,0.0000,jeden,coffee mug,window shade,0.1580,window shade | dining table | desk,window shade,0.3231,window shade | dining table | restaurant
+66,2.7500,0.0000,jeden,coffee mug,window shade,0.1518,window shade | dining table | desk,window shade,0.3123,window shade | dining table | restaurant
+67,2.7917,0.0000,jeden,coffee mug,window shade,0.1418,window shade | dining table | desk,window shade,0.3067,window shade | dining table | restaurant
+68,2.8333,0.0000,jeden,coffee mug,window shade,0.1463,window shade | dining table | desk,window shade,0.3176,window shade | dining table | restaurant
+69,2.8750,0.0000,jeden,coffee mug,window shade,0.1401,window shade | dining table | desk,window shade,0.3185,window shade | dining table | restaurant
+70,2.9167,0.0000,jeden,coffee mug,window shade,0.1384,window shade | dining table | desk,window shade,0.3145,window shade | dining table | restaurant
+71,2.9583,0.0000,jeden,coffee mug,window shade,0.1380,window shade | dining table | desk,dining table,0.3017,dining table | window shade | restaurant
+72,3.0000,0.0000,jeden,coffee mug,window shade,0.1397,window shade | dining table | desk,window shade,0.3009,window shade | dining table | restaurant
+73,3.0417,0.0000,jeden,coffee mug,window shade,0.1434,window shade | dining table | desk,dining table,0.3134,dining table | window shade | restaurant
+74,3.0833,0.0000,jeden,coffee mug,window shade,0.1439,window shade | dining table | desk,dining table,0.3092,dining table | window shade | restaurant
+75,3.1250,0.0000,jeden,coffee mug,window shade,0.1432,window shade | dining table | desk,dining table,0.3057,dining table | window shade | restaurant
+76,3.1667,0.0000,jeden,coffee mug,window shade,0.1407,window shade | dining table | desk,dining table,0.2986,dining table | window shade | restaurant
+77,3.2083,0.0000,jeden,coffee mug,window shade,0.1381,window shade | dining table | desk,dining table,0.2976,dining table | window shade | restaurant
+78,3.2500,0.0000,jeden,coffee mug,window shade,0.1368,window shade | dining table | desk,dining table,0.3012,dining table | window shade | restaurant
+79,3.2917,0.0000,jeden,coffee mug,window shade,0.1374,window shade | dining table | desk,dining table,0.2994,dining table | window shade | restaurant
+80,3.3333,0.0000,jeden,coffee mug,window shade,0.1379,window shade | dining table | desk,dining table,0.2986,dining table | window shade | restaurant
+81,3.3750,0.0000,jeden,coffee mug,window shade,0.1466,window shade | dining table | desk,dining table,0.2921,dining table | window shade | restaurant
+82,3.4167,0.0000,jeden,coffee mug,window shade,0.1428,window shade | dining table | desk,dining table,0.2902,dining table | window shade | restaurant
+83,3.4583,0.0000,jeden,coffee mug,window shade,0.1474,window shade | dining table | desk,dining table,0.2942,dining table | window shade | restaurant
+84,3.5000,0.0000,jeden,coffee mug,window shade,0.1530,window shade | dining table | desk,dining table,0.2993,dining table | window shade | restaurant
+85,3.5417,0.0000,jeden,coffee mug,window shade,0.1545,window shade | dining table | desk,dining table,0.3016,dining table | window shade | restaurant
+86,3.5833,0.0000,jeden,coffee mug,window shade,0.1580,window shade | dining table | desk,dining table,0.2979,dining table | window shade | restaurant
+87,3.6250,0.0000,jeden,coffee mug,window shade,0.1580,window shade | dining table | desk,dining table,0.3033,dining table | window shade | restaurant
+88,3.6667,0.0000,jeden,coffee mug,window shade,0.1608,window shade | dining table | desk,dining table,0.3039,dining table | window shade | restaurant
+89,3.7083,0.0000,jeden,coffee mug,window shade,0.1632,window shade | dining table | desk,dining table,0.2978,dining table | window shade | restaurant
+90,3.7500,0.0000,jeden,coffee mug,window shade,0.1614,window shade | dining table | desk,dining table,0.2973,dining table | window shade | restaurant
+91,3.7917,0.0000,jeden,coffee mug,window shade,0.1526,window shade | dining table | desk,dining table,0.3002,dining table | window shade | restaurant
+92,3.8333,0.0000,jeden,coffee mug,window shade,0.1462,window shade | dining table | desk,dining table,0.3034,dining table | window shade | restaurant
+93,3.8750,0.0000,jeden,coffee mug,window shade,0.1438,window shade | dining table | desk,dining table,0.3063,dining table | window shade | restaurant
+94,3.9167,0.0000,jeden,coffee mug,window shade,0.1466,window shade | dining table | desk,dining table,0.3074,dining table | window shade | restaurant
+95,3.9583,0.0000,jeden,coffee mug,window shade,0.1526,window shade | dining table | desk,dining table,0.3164,dining table | window shade | restaurant
+96,4.0000,0.0000,jeden,coffee mug,window shade,0.1460,window shade | dining table | desk,dining table,0.3154,dining table | window shade | restaurant
+97,4.0417,0.0000,jeden,coffee mug,window shade,0.1503,window shade | dining table | desk,dining table,0.3178,dining table | window shade | restaurant
+98,4.0833,0.0000,jeden,coffee mug,window shade,0.1529,window shade | dining table | desk,dining table,0.3170,dining table | window shade | restaurant
+99,4.1250,0.0000,jeden,coffee mug,window shade,0.1448,window shade | dining table | desk,dining table,0.3057,dining table | window shade | restaurant
+100,4.1667,0.0000,jeden,coffee mug,window shade,0.1431,window shade | dining table | desk,dining table,0.3056,dining table | window shade | restaurant
+101,4.2083,0.0000,jeden,coffee mug,window shade,0.1457,window shade | dining table | shoji,dining table,0.3049,dining table | window shade | restaurant
+102,4.2500,0.0000,jeden,coffee mug,window shade,0.1524,window shade | dining table | shoji,dining table,0.3068,dining table | window shade | restaurant
+103,4.2917,0.0000,jeden,coffee mug,window shade,0.1418,window shade | dining table | shoji,dining table,0.3058,dining table | window shade | restaurant
+104,4.3333,0.0000,jeden,coffee mug,window shade,0.1432,window shade | dining table | shoji,dining table,0.3072,dining table | window shade | restaurant
+105,4.3750,0.0000,jeden,coffee mug,window shade,0.1490,window shade | dining table | shoji,dining table,0.3049,dining table | window shade | restaurant
+106,4.4167,0.0000,jeden,coffee mug,window shade,0.1455,window shade | dining table | shoji,dining table,0.3068,dining table | window shade | restaurant
+107,4.4583,0.0000,jeden,coffee mug,window shade,0.1458,window shade | dining table | shoji,dining table,0.3066,dining table | window shade | restaurant
+108,4.5000,0.0000,jeden,coffee mug,window shade,0.1374,window shade | dining table | shoji,dining table,0.3084,dining table | window shade | restaurant
+109,4.5417,0.0000,jeden,coffee mug,window shade,0.1493,window shade | dining table | desk,dining table,0.2574,dining table | window shade | shower curtain
+110,4.5833,0.0000,jeden,coffee mug,window shade,0.1153,window shade | dining table | shower curtain,window shade,0.2934,window shade | dining table | shower curtain
+111,4.6250,0.0000,jeden,coffee mug,shower curtain,0.1515,shower curtain | window shade | dining table,window shade,0.3257,window shade | dining table | shower curtain
+112,4.6667,0.0000,jeden,coffee mug,window shade,0.3035,window shade | mosquito net | shower curtain,window shade,0.4004,window shade | shower curtain | dining table
+113,4.7083,0.0000,jeden,coffee mug,window shade,0.4815,window shade | window screen | mosquito net,window shade,0.3997,window shade | shower curtain | dining table
+114,4.7500,0.0000,jeden,coffee mug,window shade,0.3763,window shade | window screen | shower curtain,window shade,0.4228,window shade | shower curtain | mosquito net
+115,4.7917,0.0000,jeden,coffee mug,window shade,0.1559,window shade | window screen | restaurant,window shade,0.3831,window shade | shower curtain | dining table
+116,4.8333,0.0000,jeden,coffee mug,window shade,0.0575,window shade | window screen | quill,window shade,0.1345,window shade | jean | dining table
+117,4.8750,0.0000,jeden,coffee mug,potter's wheel,0.0481,potter's wheel | window shade | window screen,window shade,0.0746,window shade | potter's wheel | jean
+118,4.9167,0.0000,jeden,coffee mug,potter's wheel,0.0595,potter's wheel | plane | shoji,crossword puzzle,0.1020,crossword puzzle | cleaver | quill
+119,4.9583,0.0000,jeden,coffee mug,potter's wheel,0.0554,potter's wheel | cardigan | plane,crossword puzzle,0.2611,crossword puzzle | quill | cleaver
+120,5.0000,1.0000,przejscie,,cardigan,0.0323,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3476,crossword puzzle | quill | wooden spoon
+121,5.0417,1.0000,przejscie,,potter's wheel,0.0309,potter's wheel | cardigan | crossword puzzle,crossword puzzle,0.3326,crossword puzzle | quill | cleaver
+122,5.0833,1.0000,przejscie,,cardigan,0.0326,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3509,crossword puzzle | quill | cleaver
+123,5.1250,1.0000,przejscie,,cardigan,0.0325,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3570,crossword puzzle | quill | cleaver
+124,5.1667,1.0000,przejscie,,cardigan,0.0337,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3556,crossword puzzle | quill | cleaver
+125,5.2083,1.0000,przejscie,,cardigan,0.0380,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3616,crossword puzzle | quill | cleaver
+126,5.2500,1.0000,przejscie,,cardigan,0.0425,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3681,crossword puzzle | quill | cleaver
+127,5.2917,1.0000,przejscie,,cardigan,0.0423,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3738,crossword puzzle | quill | cleaver
+128,5.3333,1.0000,przejscie,,cardigan,0.0398,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3515,crossword puzzle | quill | cleaver
+129,5.3750,1.0000,przejscie,,cardigan,0.0379,cardigan | potter's wheel | crossword puzzle,crossword puzzle,0.3244,crossword puzzle | quill | wooden spoon
+130,5.4167,1.0000,przejscie,,potter's wheel,0.0392,potter's wheel | cardigan | plane,crossword puzzle,0.3249,crossword puzzle | quill | cleaver
+131,5.4583,1.0000,przejscie,,potter's wheel,0.0340,potter's wheel | cardigan | plane,crossword puzzle,0.3548,crossword puzzle | quill | cleaver
+132,5.5000,1.0000,przejscie,,potter's wheel,0.0359,potter's wheel | cardigan | plane,crossword puzzle,0.3209,crossword puzzle | quill | wooden spoon
+133,5.5417,1.0000,przejscie,,cardigan,0.0327,cardigan | potter's wheel | plane,crossword puzzle,0.3021,crossword puzzle | quill | cleaver
+134,5.5833,1.0000,przejscie,,cardigan,0.0320,cardigan | potter's wheel | plane,crossword puzzle,0.3287,crossword puzzle | quill | wooden spoon
+135,5.6250,1.0000,przejscie,,cardigan,0.0325,cardigan | potter's wheel | plane,crossword puzzle,0.3314,crossword puzzle | quill | cleaver
+136,5.6667,1.0000,przejscie,,cardigan,0.0351,cardigan | potter's wheel | mousetrap,crossword puzzle,0.3568,crossword puzzle | quill | cleaver
+137,5.7083,1.0000,przejscie,,cardigan,0.0322,cardigan | potter's wheel | mousetrap,crossword puzzle,0.4339,crossword puzzle | quill | cleaver
+138,5.7500,1.0000,przejscie,,cardigan,0.0311,cardigan | potter's wheel | mousetrap,crossword puzzle,0.4136,crossword puzzle | quill | cleaver
+139,5.7917,1.0000,przejscie,,cardigan,0.0312,cardigan | cup | mousetrap,crossword puzzle,0.4276,crossword puzzle | quill | cleaver
+140,5.8333,1.0000,przejscie,,cardigan,0.0359,cardigan | cup | mousetrap,crossword puzzle,0.4564,crossword puzzle | quill | hammer
+141,5.8750,1.0000,przejscie,,cardigan,0.0397,cardigan | mousetrap | cup,crossword puzzle,0.4244,crossword puzzle | quill | cleaver
+142,5.9167,1.0000,przejscie,,mousetrap,0.0465,mousetrap | cardigan | cup,crossword puzzle,0.4082,crossword puzzle | quill | wooden spoon
+143,5.9583,1.0000,przejscie,,mousetrap,0.0558,mousetrap | cardigan | cup,crossword puzzle,0.3080,crossword puzzle | quill | hammer
+144,6.0000,1.0000,przejscie,,mousetrap,0.0685,mousetrap | cardigan | wool,crossword puzzle,0.2611,crossword puzzle | quill | shoji
+145,6.0417,1.0000,przejscie,,mousetrap,0.0700,mousetrap | cardigan | cup,crossword puzzle,0.2373,crossword puzzle | quill | hammer
+146,6.0833,1.0000,przejscie,,mousetrap,0.0641,mousetrap | cardigan | cup,crossword puzzle,0.2351,crossword puzzle | quill | hammer
+147,6.1250,1.0000,przejscie,,mousetrap,0.0646,mousetrap | cardigan | cup,crossword puzzle,0.2348,crossword puzzle | quill | hammer
+148,6.1667,1.0000,przejscie,,mousetrap,0.0711,mousetrap | cardigan | cup,crossword puzzle,0.2329,crossword puzzle | quill | hammer
+149,6.2083,1.0000,przejscie,,mousetrap,0.0688,mousetrap | cardigan | cup,crossword puzzle,0.2297,crossword puzzle | quill | hammer
+150,6.2500,1.0000,przejscie,,mousetrap,0.0687,mousetrap | cardigan | cup,crossword puzzle,0.2266,crossword puzzle | quill | hammer
+151,6.2917,1.0000,przejscie,,mousetrap,0.0715,mousetrap | cardigan | cup,crossword puzzle,0.2123,crossword puzzle | quill | hammer
+152,6.3333,1.0000,przejscie,,mousetrap,0.0671,mousetrap | cardigan | cup,crossword puzzle,0.2402,crossword puzzle | quill | hammer
+153,6.3750,1.0000,przejscie,,mousetrap,0.0707,mousetrap | cardigan | cup,crossword puzzle,0.2071,crossword puzzle | quill | shoji
+154,6.4167,1.0000,przejscie,,mousetrap,0.0644,mousetrap | cardigan | cup,crossword puzzle,0.1866,crossword puzzle | quill | shoji
+155,6.4583,1.0000,przejscie,,mousetrap,0.0672,mousetrap | cardigan | cup,crossword puzzle,0.1907,crossword puzzle | quill | hammer
+156,6.5000,2.0000,jeden,computer keyboard,mousetrap,0.0674,mousetrap | cardigan | cup,crossword puzzle,0.1847,crossword puzzle | quill | shoji
+157,6.5417,2.0000,jeden,computer keyboard,mousetrap,0.0636,mousetrap | cardigan | cup,crossword puzzle,0.1967,crossword puzzle | quill | hammer
+158,6.5833,2.0000,jeden,computer keyboard,mousetrap,0.0814,mousetrap | cardigan | cup,crossword puzzle,0.2044,crossword puzzle | quill | shoji
+159,6.6250,2.0000,jeden,computer keyboard,mousetrap,0.0751,mousetrap | cardigan | cup,crossword puzzle,0.2108,crossword puzzle | quill | shoji
+160,6.6667,2.0000,jeden,computer keyboard,mousetrap,0.0719,mousetrap | cardigan | cup,crossword puzzle,0.1963,crossword puzzle | quill | shoji
+161,6.7083,2.0000,jeden,computer keyboard,mousetrap,0.0741,mousetrap | cardigan | cup,crossword puzzle,0.2100,crossword puzzle | quill | shoji
+162,6.7500,2.0000,jeden,computer keyboard,mousetrap,0.0700,mousetrap | cardigan | cup,quill,0.1830,quill | crossword puzzle | hammer
+163,6.7917,2.0000,jeden,computer keyboard,mousetrap,0.0742,mousetrap | cardigan | cup,crossword puzzle,0.1900,crossword puzzle | quill | hammer
+164,6.8333,2.0000,jeden,computer keyboard,mousetrap,0.0716,mousetrap | cardigan | cup,quill,0.1766,quill | crossword puzzle | hammer
+165,6.8750,2.0000,jeden,computer keyboard,mousetrap,0.0700,mousetrap | cardigan | cup,quill,0.1901,quill | crossword puzzle | shoji
+166,6.9167,2.0000,jeden,computer keyboard,mousetrap,0.0689,mousetrap | cardigan | cup,quill,0.1879,quill | crossword puzzle | shoji
+167,6.9583,2.0000,jeden,computer keyboard,mousetrap,0.0739,mousetrap | cardigan | cup,quill,0.2159,quill | crossword puzzle | shoji
+168,7.0000,2.0000,jeden,computer keyboard,mousetrap,0.0708,mousetrap | cardigan | cup,quill,0.2086,quill | crossword puzzle | shoji
+169,7.0417,2.0000,jeden,computer keyboard,mousetrap,0.0616,mousetrap | cardigan | cup,quill,0.2429,quill | crossword puzzle | shoji
+170,7.0833,2.0000,jeden,computer keyboard,mousetrap,0.0605,mousetrap | cup | cardigan,quill,0.2498,quill | crossword puzzle | shoji
+171,7.1250,2.0000,jeden,computer keyboard,mousetrap,0.0619,mousetrap | cup | cardigan,quill,0.2561,quill | crossword puzzle | hammer
+172,7.1667,2.0000,jeden,computer keyboard,mousetrap,0.0610,mousetrap | cardigan | cup,quill,0.2437,quill | crossword puzzle | shoji
+173,7.2083,2.0000,jeden,computer keyboard,mousetrap,0.0594,mousetrap | cup | cardigan,quill,0.2257,quill | crossword puzzle | shoji
+174,7.2500,2.0000,jeden,computer keyboard,mousetrap,0.0563,mousetrap | cup | cardigan,quill,0.2420,quill | crossword puzzle | shoji
+175,7.2917,2.0000,jeden,computer keyboard,mousetrap,0.0617,mousetrap | cup | cardigan,quill,0.2642,quill | crossword puzzle | shoji
+176,7.3333,2.0000,jeden,computer keyboard,mousetrap,0.0674,mousetrap | cup | cardigan,quill,0.2497,quill | crossword puzzle | shoji
+177,7.3750,2.0000,jeden,computer keyboard,mousetrap,0.0687,mousetrap | cup | cardigan,quill,0.2482,quill | crossword puzzle | shoji
+178,7.4167,2.0000,jeden,computer keyboard,mousetrap,0.0664,mousetrap | cup | cardigan,crossword puzzle,0.2138,crossword puzzle | quill | shoji
+179,7.4583,2.0000,jeden,computer keyboard,mousetrap,0.0599,mousetrap | cup | cardigan,crossword puzzle,0.2458,crossword puzzle | quill | shoji
+180,7.5000,2.0000,jeden,computer keyboard,mousetrap,0.0618,mousetrap | cup | cardigan,crossword puzzle,0.2222,crossword puzzle | quill | shoji
+181,7.5417,2.0000,jeden,computer keyboard,mousetrap,0.0631,mousetrap | cardigan | cup,crossword puzzle,0.2654,crossword puzzle | quill | shoji
+182,7.5833,2.0000,jeden,computer keyboard,mousetrap,0.0678,mousetrap | cardigan | cup,crossword puzzle,0.2589,crossword puzzle | quill | shoji
+183,7.6250,2.0000,jeden,computer keyboard,mousetrap,0.0688,mousetrap | cardigan | cup,crossword puzzle,0.2428,crossword puzzle | quill | shoji
+184,7.6667,2.0000,jeden,computer keyboard,mousetrap,0.0628,mousetrap | cardigan | wool,crossword puzzle,0.2200,crossword puzzle | quill | shoji
+185,7.7083,2.0000,jeden,computer keyboard,mousetrap,0.0629,mousetrap | cardigan | cup,quill,0.2157,quill | crossword puzzle | shoji
+186,7.7500,2.0000,jeden,computer keyboard,mousetrap,0.0538,mousetrap | cardigan | cup,crossword puzzle,0.2444,crossword puzzle | quill | shoji
+187,7.7917,2.0000,jeden,computer keyboard,mousetrap,0.0545,mousetrap | cup | cardigan,quill,0.2263,quill | crossword puzzle | shoji
+188,7.8333,2.0000,jeden,computer keyboard,mousetrap,0.0621,mousetrap | cardigan | cup,quill,0.2369,quill | crossword puzzle | shoji
+189,7.8750,2.0000,jeden,computer keyboard,mousetrap,0.0622,mousetrap | cardigan | cup,quill,0.2644,quill | crossword puzzle | shoji
+190,7.9167,2.0000,jeden,computer keyboard,mousetrap,0.0540,mousetrap | cardigan | cup,quill,0.2543,quill | crossword puzzle | shoji
+191,7.9583,2.0000,jeden,computer keyboard,mousetrap,0.0591,mousetrap | cardigan | cup,crossword puzzle,0.2723,crossword puzzle | quill | shoji
+192,8.0000,2.0000,jeden,computer keyboard,mousetrap,0.0581,mousetrap | cardigan | cup,crossword puzzle,0.3156,crossword puzzle | quill | shoji
+193,8.0417,2.0000,jeden,computer keyboard,mousetrap,0.0536,mousetrap | cardigan | cup,crossword puzzle,0.2605,crossword puzzle | quill | shoji
+194,8.0833,2.0000,jeden,computer keyboard,mousetrap,0.0517,mousetrap | cup | cardigan,quill,0.2401,quill | crossword puzzle | shoji
+195,8.1250,2.0000,jeden,computer keyboard,mousetrap,0.0532,mousetrap | cardigan | cup,quill,0.2243,quill | crossword puzzle | shoji
+196,8.1667,2.0000,jeden,computer keyboard,mousetrap,0.0576,mousetrap | cup | cardigan,quill,0.2307,quill | crossword puzzle | shoji
+197,8.2083,2.0000,jeden,computer keyboard,mousetrap,0.0643,mousetrap | cardigan | cup,quill,0.2273,quill | crossword puzzle | shoji
+198,8.2500,2.0000,jeden,computer keyboard,mousetrap,0.0646,mousetrap | cardigan | cup,crossword puzzle,0.2244,crossword puzzle | quill | shoji
+199,8.2917,2.0000,jeden,computer keyboard,mousetrap,0.0650,mousetrap | cup | cardigan,crossword puzzle,0.2438,crossword puzzle | quill | shoji
+200,8.3333,2.0000,jeden,computer keyboard,mousetrap,0.0694,mousetrap | cardigan | cup,crossword puzzle,0.2331,crossword puzzle | quill | cleaver
+201,8.3750,2.0000,jeden,computer keyboard,mousetrap,0.0681,mousetrap | cardigan | cup,quill,0.2147,quill | crossword puzzle | spatula
+202,8.4167,2.0000,jeden,computer keyboard,mousetrap,0.0620,mousetrap | cardigan | cup,quill,0.2445,quill | crossword puzzle | cleaver
+203,8.4583,2.0000,jeden,computer keyboard,mousetrap,0.0560,mousetrap | cardigan | cup,quill,0.2331,quill | crossword puzzle | cleaver
+204,8.5000,2.0000,jeden,computer keyboard,mousetrap,0.0670,mousetrap | cardigan | cup,quill,0.2803,quill | crossword puzzle | cleaver
+205,8.5417,2.0000,jeden,computer keyboard,mousetrap,0.0743,mousetrap | cardigan | cup,quill,0.2524,quill | crossword puzzle | spatula
+206,8.5833,2.0000,jeden,computer keyboard,mousetrap,0.0808,mousetrap | cardigan | cup,quill,0.2225,quill | crossword puzzle | spatula
+207,8.6250,2.0000,jeden,computer keyboard,mousetrap,0.0768,mousetrap | cardigan | cup,quill,0.2240,quill | crossword puzzle | cleaver
+208,8.6667,2.0000,jeden,computer keyboard,mousetrap,0.0793,mousetrap | cardigan | cup,quill,0.2000,quill | crossword puzzle | cleaver
+209,8.7083,2.0000,jeden,computer keyboard,mousetrap,0.0734,mousetrap | cardigan | cup,quill,0.2094,quill | crossword puzzle | mortar
+210,8.7500,2.0000,jeden,computer keyboard,mousetrap,0.0672,mousetrap | cardigan | coffee mug,crossword puzzle,0.1932,crossword puzzle | quill | mortar
+211,8.7917,2.0000,jeden,computer keyboard,mousetrap,0.0689,mousetrap | cardigan | coffee mug,crossword puzzle,0.2281,crossword puzzle | quill | mortar
+212,8.8333,2.0000,jeden,computer keyboard,mousetrap,0.0626,mousetrap | cardigan | crossword puzzle,crossword puzzle,0.2150,crossword puzzle | quill | mortar
+213,8.8750,2.0000,jeden,computer keyboard,mousetrap,0.0654,mousetrap | cardigan | cup,quill,0.1816,quill | crossword puzzle | cleaver
+214,8.9167,2.0000,jeden,computer keyboard,mousetrap,0.0728,mousetrap | cardigan | crossword puzzle,quill,0.1807,quill | crossword puzzle | mortar
+215,8.9583,2.0000,jeden,computer keyboard,mousetrap,0.0572,mousetrap | cardigan | cup,quill,0.1664,quill | crossword puzzle | mortar
+216,9.0000,2.0000,jeden,computer keyboard,mousetrap,0.0556,mousetrap | coffee mug | cup,crossword puzzle,0.1698,crossword puzzle | quill | mortar
+217,9.0417,2.0000,jeden,computer keyboard,mousetrap,0.0592,mousetrap | cardigan | coffee mug,quill,0.1490,quill | crossword puzzle | cleaver
+218,9.0833,2.0000,jeden,computer keyboard,mousetrap,0.0395,mousetrap | window screen | cardigan,crossword puzzle,0.1818,crossword puzzle | quill | restaurant
+219,9.1250,2.0000,jeden,computer keyboard,window screen,0.0474,window screen | beaker | cardigan,crossword puzzle,0.0903,crossword puzzle | restaurant | quill
+220,9.1667,2.0000,jeden,computer keyboard,window screen,0.0911,window screen | window shade | quill,restaurant,0.1271,restaurant | plate | dining table
+221,9.2083,2.0000,jeden,computer keyboard,window shade,0.1216,window shade | window screen | shower curtain,restaurant,0.1648,restaurant | dining table | window shade
+222,9.2500,2.0000,jeden,computer keyboard,window shade,0.3769,window shade | window screen | shower curtain,restaurant,0.1628,restaurant | window shade | dining table
+223,9.2917,2.0000,jeden,computer keyboard,window shade,0.4468,window shade | window screen | mosquito net,window shade,0.3014,window shade | restaurant | dining table
+224,9.3333,2.0000,jeden,computer keyboard,window shade,0.4783,window shade | window screen | pajama,window shade,0.5161,window shade | restaurant | shoji
+225,9.3750,2.0000,jeden,computer keyboard,window shade,0.2473,window shade | window screen | notebook,window shade,0.5878,window shade | restaurant | shoji
+226,9.4167,2.0000,jeden,computer keyboard,notebook,0.2027,notebook | laptop | window shade,window shade,0.5823,window shade | notebook | shoji
+227,9.4583,2.0000,jeden,computer keyboard,notebook,0.2773,notebook | laptop | window shade,window shade,0.3667,window shade | notebook | laptop
+228,9.5000,2.0000,jeden,computer keyboard,notebook,0.2998,notebook | laptop | window shade,window shade,0.2821,window shade | notebook | laptop
+229,9.5417,2.0000,jeden,computer keyboard,notebook,0.3250,notebook | laptop | window shade,window shade,0.2354,window shade | notebook | laptop
+230,9.5833,2.0000,jeden,computer keyboard,notebook,0.3191,notebook | laptop | window shade,window shade,0.2885,window shade | notebook | laptop
+231,9.6250,2.0000,jeden,computer keyboard,notebook,0.3472,notebook | laptop | window shade,window shade,0.2841,window shade | notebook | laptop
+232,9.6667,2.0000,jeden,computer keyboard,notebook,0.3312,notebook | laptop | window screen,window shade,0.2991,window shade | notebook | laptop
+233,9.7083,2.0000,jeden,computer keyboard,notebook,0.2994,notebook | laptop | window screen,window shade,0.3541,window shade | notebook | shoji
+234,9.7500,2.0000,jeden,computer keyboard,notebook,0.2932,notebook | laptop | window shade,window shade,0.3741,window shade | notebook | shoji
+235,9.7917,2.0000,jeden,computer keyboard,notebook,0.3024,notebook | laptop | window shade,window shade,0.3766,window shade | notebook | shoji
+236,9.8333,2.0000,jeden,computer keyboard,notebook,0.3156,notebook | laptop | window shade,window shade,0.3824,window shade | notebook | studio couch
+237,9.8750,2.0000,jeden,computer keyboard,notebook,0.3516,notebook | laptop | window shade,window shade,0.3396,window shade | notebook | studio couch
+238,9.9167,2.0000,jeden,computer keyboard,notebook,0.3340,notebook | laptop | window shade,window shade,0.3687,window shade | notebook | studio couch
+239,9.9583,2.0000,jeden,computer keyboard,notebook,0.3549,notebook | laptop | window screen,window shade,0.3864,window shade | notebook | studio couch
+240,10.0000,2.0000,jeden,computer keyboard,notebook,0.3350,notebook | laptop | window screen,window shade,0.3741,window shade | notebook | studio couch
+241,10.0417,2.0000,jeden,computer keyboard,notebook,0.3522,notebook | laptop | window screen,window shade,0.3511,window shade | notebook | studio couch
+242,10.0833,2.0000,jeden,computer keyboard,notebook,0.3373,notebook | laptop | window screen,window shade,0.3379,window shade | notebook | studio couch
+243,10.1250,2.0000,jeden,computer keyboard,notebook,0.3245,notebook | laptop | window screen,window shade,0.2975,window shade | notebook | laptop
+244,10.1667,2.0000,jeden,computer keyboard,notebook,0.3189,notebook | laptop | window screen,window shade,0.3165,window shade | notebook | laptop
+245,10.2083,2.0000,jeden,computer keyboard,notebook,0.2870,notebook | laptop | window screen,window shade,0.2522,window shade | notebook | laptop
+246,10.2500,2.0000,jeden,computer keyboard,notebook,0.2962,notebook | laptop | window screen,window shade,0.2320,window shade | notebook | laptop
+247,10.2917,2.0000,jeden,computer keyboard,notebook,0.2902,notebook | laptop | window screen,window shade,0.2312,window shade | notebook | laptop
+248,10.3333,2.0000,jeden,computer keyboard,notebook,0.3077,notebook | laptop | window screen,window shade,0.2224,window shade | notebook | laptop
+249,10.3750,2.0000,jeden,computer keyboard,notebook,0.3134,notebook | laptop | window screen,notebook,0.2165,notebook | window shade | laptop
+250,10.4167,2.0000,jeden,computer keyboard,notebook,0.3275,notebook | laptop | window screen,notebook,0.2415,notebook | window shade | laptop
+251,10.4583,2.0000,jeden,computer keyboard,notebook,0.3467,notebook | laptop | window screen,notebook,0.2153,notebook | window shade | laptop
+252,10.5000,2.0000,jeden,computer keyboard,notebook,0.3104,notebook | laptop | window screen,notebook,0.2201,notebook | window shade | laptop
+253,10.5417,2.0000,jeden,computer keyboard,notebook,0.3486,notebook | laptop | window screen,notebook,0.3832,notebook | laptop | window shade
+254,10.5833,2.0000,jeden,computer keyboard,notebook,0.4551,notebook | laptop | window screen,notebook,0.3776,notebook | laptop | window shade
+255,10.6250,2.0000,jeden,computer keyboard,notebook,0.4553,notebook | laptop | window screen,notebook,0.3845,notebook | laptop | window shade
+256,10.6667,2.0000,jeden,computer keyboard,notebook,0.4189,notebook | laptop | window screen,notebook,0.3077,notebook | window shade | laptop
+257,10.7083,2.0000,jeden,computer keyboard,notebook,0.3321,notebook | window screen | laptop,notebook,0.2180,notebook | window shade | harmonica
+258,10.7500,2.0000,jeden,computer keyboard,notebook,0.3005,notebook | window screen | laptop,notebook,0.3436,notebook | window shade | laptop
+259,10.7917,2.0000,jeden,computer keyboard,notebook,0.2702,notebook | window screen | laptop,notebook,0.3708,notebook | window shade | laptop
+260,10.8333,2.0000,jeden,computer keyboard,notebook,0.3288,notebook | window screen | laptop,notebook,0.3068,notebook | window shade | laptop
+261,10.8750,2.0000,jeden,computer keyboard,notebook,0.3177,notebook | window screen | laptop,notebook,0.2717,notebook | window shade | cellular telephone
+262,10.9167,2.0000,jeden,computer keyboard,notebook,0.3068,notebook | window screen | laptop,notebook,0.2347,notebook | window shade | cellular telephone
+263,10.9583,2.0000,jeden,computer keyboard,notebook,0.3077,notebook | window screen | laptop,notebook,0.2613,notebook | window shade | cellular telephone
+264,11.0000,2.0000,jeden,computer keyboard,notebook,0.3535,notebook | window screen | laptop,notebook,0.1682,notebook | window shade | cellular telephone
+265,11.0417,2.0000,jeden,computer keyboard,notebook,0.3631,notebook | window screen | laptop,window shade,0.1574,window shade | notebook | cellular telephone
+266,11.0833,2.0000,jeden,computer keyboard,notebook,0.3749,notebook | window screen | laptop,window shade,0.1551,window shade | notebook | cellular telephone
+267,11.1250,2.0000,jeden,computer keyboard,notebook,0.4167,notebook | window screen | laptop,notebook,0.1531,notebook | window shade | cellular telephone
+268,11.1667,2.0000,jeden,computer keyboard,notebook,0.4266,notebook | window screen | laptop,notebook,0.1658,notebook | window shade | cellular telephone
+269,11.2083,2.0000,jeden,computer keyboard,notebook,0.3892,notebook | window screen | laptop,window shade,0.1550,window shade | notebook | cellular telephone
+270,11.2500,2.0000,jeden,computer keyboard,notebook,0.3884,notebook | window screen | laptop,window shade,0.1687,window shade | notebook | cellular telephone
+271,11.2917,2.0000,jeden,computer keyboard,notebook,0.3975,notebook | window screen | laptop,window shade,0.1503,window shade | cellular telephone | harmonica
+272,11.3333,2.0000,jeden,computer keyboard,notebook,0.4122,notebook | window screen | laptop,window shade,0.1503,window shade | cellular telephone | harmonica
+273,11.3750,2.0000,jeden,computer keyboard,notebook,0.3843,notebook | window screen | laptop,window shade,0.1585,window shade | cellular telephone | notebook
+274,11.4167,2.0000,jeden,computer keyboard,notebook,0.3517,notebook | window screen | laptop,window shade,0.1783,window shade | cellular telephone | notebook
+275,11.4583,2.0000,jeden,computer keyboard,notebook,0.3243,notebook | window screen | laptop,window shade,0.1620,window shade | cellular telephone | harmonica
+276,11.5000,3.0000,przejscie,,notebook,0.3319,notebook | window screen | laptop,window shade,0.1541,window shade | cellular telephone | notebook
+277,11.5417,3.0000,przejscie,,notebook,0.3279,notebook | window screen | laptop,window shade,0.1626,window shade | cellular telephone | notebook
+278,11.5833,3.0000,przejscie,,notebook,0.3214,notebook | window screen | laptop,window shade,0.1877,window shade | cellular telephone | notebook
+279,11.6250,3.0000,przejscie,,notebook,0.2296,notebook | window screen | window shade,window shade,0.1948,window shade | Loafer | notebook
+280,11.6667,3.0000,przejscie,,notebook,0.1920,notebook | window screen | window shade,window shade,0.1494,window shade | Loafer | cellular telephone
+281,11.7083,3.0000,przejscie,,notebook,0.2208,notebook | window screen | window shade,window shade,0.1536,window shade | Loafer | cellular telephone
+282,11.7500,3.0000,przejscie,,notebook,0.2206,notebook | window screen | window shade,window shade,0.1341,window shade | notebook | Loafer
+283,11.7917,3.0000,przejscie,,notebook,0.2424,notebook | window screen | window shade,window shade,0.1350,window shade | Loafer | cellular telephone
+284,11.8333,3.0000,przejscie,,notebook,0.2381,notebook | window screen | window shade,window shade,0.1462,window shade | Loafer | sock
+285,11.8750,3.0000,przejscie,,notebook,0.2444,notebook | window screen | window shade,window shade,0.1650,window shade | sock | Loafer
+286,11.9167,3.0000,przejscie,,notebook,0.2680,notebook | window screen | window shade,window shade,0.1746,window shade | sock | jean
+287,11.9583,3.0000,przejscie,,notebook,0.2844,notebook | window screen | window shade,window shade,0.1573,window shade | sock | Loafer
+288,12.0000,3.0000,przejscie,,notebook,0.2809,notebook | window screen | window shade,window shade,0.1170,window shade | sock | Loafer
+289,12.0417,3.0000,przejscie,,notebook,0.2145,notebook | window screen | window shade,window shade,0.1173,window shade | sock | Loafer
+290,12.0833,3.0000,przejscie,,notebook,0.2654,notebook | window screen | laptop,window shade,0.1204,window shade | sock | notebook
+291,12.1250,3.0000,przejscie,,notebook,0.2366,notebook | window screen | window shade,window shade,0.1138,window shade | sock | cellular telephone
+292,12.1667,3.0000,przejscie,,notebook,0.2730,notebook | window screen | laptop,window shade,0.1215,window shade | cellular telephone | notebook
+293,12.2083,3.0000,przejscie,,notebook,0.2232,notebook | window screen | window shade,window shade,0.1285,window shade | cellular telephone | notebook
+294,12.2500,3.0000,przejscie,,notebook,0.2452,notebook | window screen | window shade,window shade,0.0990,window shade | cellular telephone | notebook
+295,12.2917,3.0000,przejscie,,notebook,0.2025,notebook | window screen | window shade,window shade,0.0926,window shade | cellular telephone | notebook
+296,12.3333,3.0000,przejscie,,notebook,0.1818,notebook | window screen | window shade,window shade,0.1000,window shade | cellular telephone | notebook
+297,12.3750,3.0000,przejscie,,notebook,0.1511,notebook | window screen | window shade,window shade,0.1108,window shade | notebook | cellular telephone
+298,12.4167,3.0000,przejscie,,notebook,0.1400,notebook | window screen | window shade,window shade,0.1380,window shade | notebook | cellular telephone
+299,12.4583,3.0000,przejscie,,notebook,0.1440,notebook | window screen | window shade,window shade,0.1566,window shade | notebook | cellular telephone
+300,12.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1547,notebook | window screen | window shade,window shade,0.1537,window shade | notebook | cellular telephone
+301,12.5417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1370,notebook | window screen | window shade,window shade,0.1680,window shade | cellular telephone | notebook
+302,12.5833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1446,notebook | window screen | window shade,window shade,0.1614,window shade | notebook | cellular telephone
+303,12.6250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1258,notebook | window screen | window shade,window shade,0.1535,window shade | notebook | cellular telephone
+304,12.6667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1090,notebook | window screen | window shade,window shade,0.1454,window shade | notebook | cellular telephone
+305,12.7083,4.0000,kilka,coffee mug; computer keyboard,window screen,0.0870,window screen | notebook | window shade,window shade,0.1244,window shade | notebook | cellular telephone
+306,12.7500,4.0000,kilka,coffee mug; computer keyboard,window screen,0.0905,window screen | notebook | window shade,notebook,0.1887,notebook | window shade | harmonica
+307,12.7917,4.0000,kilka,coffee mug; computer keyboard,window screen,0.0805,window screen | notebook | window shade,notebook,0.1482,notebook | window shade | cellular telephone
+308,12.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.0855,notebook | window screen | window shade,notebook,0.1681,notebook | window shade | harmonica
+309,12.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.0840,notebook | window screen | window shade,notebook,0.1920,notebook | cellular telephone | window shade
+310,12.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.0955,notebook | window screen | window shade,notebook,0.1416,notebook | harmonica | window shade
+311,12.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1274,notebook | window screen | window shade,notebook,0.3088,notebook | window shade | harmonica
+312,13.0000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1616,notebook | window screen | hand-held computer,notebook,0.2932,notebook | window shade | harmonica
+313,13.0417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1338,notebook | hand-held computer | window screen,notebook,0.2016,notebook | window shade | studio couch
+314,13.0833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1492,notebook | window screen | hand-held computer,notebook,0.2389,notebook | window shade | remote control
+315,13.1250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1967,notebook | hand-held computer | window screen,notebook,0.2872,notebook | studio couch | remote control
+316,13.1667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1175,notebook | window screen | window shade,notebook,0.3060,notebook | remote control | studio couch
+317,13.2083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1252,notebook | window screen | window shade,notebook,0.3837,notebook | studio couch | window shade
+318,13.2500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1253,notebook | window screen | window shade,notebook,0.1367,notebook | window shade | studio couch
+319,13.2917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1207,notebook | window screen | window shade,notebook,0.2350,notebook | window shade | studio couch
+320,13.3333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1668,notebook | window screen | window shade,notebook,0.2320,notebook | window shade | cleaver
+321,13.3750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2785,notebook | window screen | hand-held computer,notebook,0.1664,notebook | window shade | window screen
+322,13.4167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1886,notebook | hand-held computer | window screen,notebook,0.2995,notebook | window shade | cleaver
+323,13.4583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2436,notebook | window screen | hand-held computer,notebook,0.3518,notebook | cleaver | window shade
+324,13.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2065,notebook | hand-held computer | window screen,notebook,0.3958,notebook | cleaver | window shade
+325,13.5417,4.0000,kilka,coffee mug; computer keyboard,window screen,0.1067,window screen | notebook | hand-held computer,window shade,0.1808,window shade | cleaver | window screen
+326,13.5833,4.0000,kilka,coffee mug; computer keyboard,window screen,0.1551,window screen | window shade | notebook,window shade,0.3400,window shade | window screen | rocking chair
+327,13.6250,4.0000,kilka,coffee mug; computer keyboard,window shade,0.2127,window shade | window screen | notebook,window shade,0.2067,window shade | shower curtain | rocking chair
+328,13.6667,4.0000,kilka,coffee mug; computer keyboard,pajama,0.1728,pajama | notebook | window shade,shower curtain,0.1670,shower curtain | rocking chair | wool
+329,13.7083,4.0000,kilka,coffee mug; computer keyboard,pajama,0.1780,pajama | notebook | hand-held computer,wool,0.1125,wool | shower curtain | pajama
+330,13.7500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1837,notebook | hand-held computer | pajama,wool,0.1418,wool | notebook | crossword puzzle
+331,13.7917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3191,notebook | hand-held computer | laptop,crossword puzzle,0.1409,crossword puzzle | laptop | notebook
+332,13.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.4004,notebook | laptop | computer keyboard,crossword puzzle,0.2188,crossword puzzle | laptop | notebook
+333,13.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3033,notebook | computer keyboard | coffee mug,laptop,0.2766,laptop | notebook | crossword puzzle
+334,13.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2663,notebook | computer keyboard | coffee mug,notebook,0.2930,notebook | laptop | crossword puzzle
+335,13.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2144,notebook | computer keyboard | space bar,notebook,0.2821,notebook | crossword puzzle | laptop
+336,14.0000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2343,notebook | computer keyboard | space bar,notebook,0.3096,notebook | crossword puzzle | laptop
+337,14.0417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2269,notebook | computer keyboard | coffee mug,notebook,0.2848,notebook | crossword puzzle | laptop
+338,14.0833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3049,notebook | computer keyboard | coffee mug,notebook,0.3042,notebook | crossword puzzle | laptop
+339,14.1250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2544,notebook | computer keyboard | coffee mug,notebook,0.3604,notebook | crossword puzzle | laptop
+340,14.1667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2438,notebook | computer keyboard | coffee mug,notebook,0.3953,notebook | crossword puzzle | laptop
+341,14.2083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1971,notebook | coffee mug | computer keyboard,notebook,0.3021,notebook | crossword puzzle | laptop
+342,14.2500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2004,notebook | coffee mug | computer keyboard,notebook,0.3451,notebook | crossword puzzle | laptop
+343,14.2917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1933,notebook | coffee mug | computer keyboard,notebook,0.3687,notebook | crossword puzzle | laptop
+344,14.3333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1921,notebook | coffee mug | computer keyboard,notebook,0.3352,notebook | crossword puzzle | laptop
+345,14.3750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2028,notebook | coffee mug | computer keyboard,notebook,0.3428,notebook | crossword puzzle | laptop
+346,14.4167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2058,notebook | coffee mug | computer keyboard,notebook,0.3908,notebook | laptop | crossword puzzle
+347,14.4583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1700,notebook | coffee mug | computer keyboard,notebook,0.3067,notebook | crossword puzzle | laptop
+348,14.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1436,notebook | coffee mug | computer keyboard,crossword puzzle,0.3273,crossword puzzle | notebook | laptop
+349,14.5417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1834,notebook | coffee mug | computer keyboard,crossword puzzle,0.2850,crossword puzzle | notebook | laptop
+350,14.5833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1576,notebook | computer keyboard | coffee mug,notebook,0.2848,notebook | crossword puzzle | laptop
+351,14.6250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.1879,notebook | computer keyboard | coffee mug,notebook,0.2959,notebook | crossword puzzle | computer keyboard
+352,14.6667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2258,notebook | computer keyboard | coffee mug,notebook,0.2895,notebook | crossword puzzle | laptop
+353,14.7083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2170,notebook | computer keyboard | coffee mug,notebook,0.3317,notebook | crossword puzzle | computer keyboard
+354,14.7500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2635,notebook | computer keyboard | coffee mug,notebook,0.2981,notebook | crossword puzzle | laptop
+355,14.7917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2489,notebook | computer keyboard | coffee mug,notebook,0.3731,notebook | laptop | crossword puzzle
+356,14.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2331,notebook | computer keyboard | coffee mug,notebook,0.3728,notebook | laptop | crossword puzzle
+357,14.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2188,notebook | computer keyboard | coffee mug,notebook,0.3699,notebook | laptop | crossword puzzle
+358,14.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2084,notebook | computer keyboard | coffee mug,notebook,0.3486,notebook | laptop | crossword puzzle
+359,14.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2030,notebook | computer keyboard | coffee mug,notebook,0.3097,notebook | crossword puzzle | laptop
+360,15.0000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2244,notebook | computer keyboard | coffee mug,notebook,0.2915,notebook | crossword puzzle | laptop
+361,15.0417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2097,notebook | computer keyboard | coffee mug,notebook,0.2870,notebook | crossword puzzle | laptop
+362,15.0833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2024,notebook | computer keyboard | coffee mug,notebook,0.3315,notebook | laptop | crossword puzzle
+363,15.1250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2157,notebook | computer keyboard | coffee mug,notebook,0.3332,notebook | laptop | crossword puzzle
+364,15.1667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2954,notebook | computer keyboard | mouse,notebook,0.3875,notebook | laptop | crossword puzzle
+365,15.2083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2655,notebook | computer keyboard | coffee mug,notebook,0.4000,notebook | laptop | crossword puzzle
+366,15.2500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2375,notebook | computer keyboard | mouse,notebook,0.4186,notebook | laptop | crossword puzzle
+367,15.2917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2261,notebook | computer keyboard | mouse,notebook,0.4123,notebook | laptop | crossword puzzle
+368,15.3333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2098,notebook | computer keyboard | mouse,notebook,0.4162,notebook | laptop | crossword puzzle
+369,15.3750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2356,notebook | computer keyboard | space bar,notebook,0.3959,notebook | laptop | crossword puzzle
+370,15.4167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2521,notebook | computer keyboard | space bar,notebook,0.3706,notebook | laptop | crossword puzzle
+371,15.4583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2958,notebook | mouse | computer keyboard,notebook,0.2740,notebook | laptop | computer keyboard
+372,15.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2978,notebook | laptop | mouse,notebook,0.2827,notebook | laptop | computer keyboard
+373,15.5417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2942,notebook | mouse | laptop,notebook,0.2964,notebook | laptop | computer keyboard
+374,15.5833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2965,notebook | mouse | laptop,notebook,0.2729,notebook | laptop | crossword puzzle
+375,15.6250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2820,notebook | computer keyboard | coffee mug,notebook,0.2614,notebook | laptop | crossword puzzle
+376,15.6667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2916,notebook | coffee mug | laptop,notebook,0.2614,notebook | laptop | crossword puzzle
+377,15.7083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2632,notebook | coffee mug | computer keyboard,notebook,0.2467,notebook | laptop | crossword puzzle
+378,15.7500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2706,notebook | coffee mug | computer keyboard,notebook,0.2447,notebook | laptop | crossword puzzle
+379,15.7917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2931,notebook | mouse | coffee mug,notebook,0.2283,notebook | laptop | crossword puzzle
+380,15.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2898,notebook | mouse | computer keyboard,notebook,0.2147,notebook | crossword puzzle | laptop
+381,15.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3044,notebook | coffee mug | laptop,notebook,0.2369,notebook | laptop | crossword puzzle
+382,15.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2389,notebook | computer keyboard | coffee mug,notebook,0.2623,notebook | laptop | computer keyboard
+383,15.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2125,notebook | computer keyboard | mouse,notebook,0.2519,notebook | crossword puzzle | computer keyboard
+384,16.0000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2082,notebook | computer keyboard | mouse,notebook,0.2822,notebook | computer keyboard | laptop
+385,16.0417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2308,notebook | computer keyboard | mouse,notebook,0.2614,notebook | crossword puzzle | laptop
+386,16.0833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2323,notebook | computer keyboard | coffee mug,notebook,0.2805,notebook | crossword puzzle | laptop
+387,16.1250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2552,notebook | computer keyboard | mouse,notebook,0.3110,notebook | crossword puzzle | laptop
+388,16.1667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2824,notebook | computer keyboard | mouse,notebook,0.2672,notebook | crossword puzzle | laptop
+389,16.2083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2905,notebook | computer keyboard | mouse,notebook,0.2446,notebook | crossword puzzle | laptop
+390,16.2500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2766,notebook | coffee mug | computer keyboard,notebook,0.2679,notebook | crossword puzzle | laptop
+391,16.2917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2541,notebook | coffee mug | laptop,notebook,0.2376,notebook | crossword puzzle | laptop
+392,16.3333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2722,notebook | laptop | coffee mug,notebook,0.2487,notebook | crossword puzzle | laptop
+393,16.3750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2868,notebook | laptop | computer keyboard,notebook,0.2777,notebook | crossword puzzle | laptop
+394,16.4167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3189,notebook | laptop | computer keyboard,notebook,0.2989,notebook | crossword puzzle | laptop
+395,16.4583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3357,notebook | laptop | computer keyboard,notebook,0.2602,notebook | crossword puzzle | computer keyboard
+396,16.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3177,notebook | laptop | computer keyboard,notebook,0.2613,notebook | crossword puzzle | computer keyboard
+397,16.5417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2837,notebook | laptop | computer keyboard,notebook,0.2737,notebook | crossword puzzle | laptop
+398,16.5833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2501,notebook | laptop | computer keyboard,notebook,0.2681,notebook | crossword puzzle | laptop
+399,16.6250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2734,notebook | computer keyboard | laptop,notebook,0.2772,notebook | crossword puzzle | laptop
+400,16.6667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2779,notebook | computer keyboard | laptop,notebook,0.2990,notebook | laptop | computer keyboard
+401,16.7083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2806,notebook | computer keyboard | laptop,notebook,0.2867,notebook | laptop | computer keyboard
+402,16.7500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2724,notebook | computer keyboard | laptop,notebook,0.2905,notebook | laptop | computer keyboard
+403,16.7917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2792,notebook | computer keyboard | laptop,notebook,0.2944,notebook | laptop | computer keyboard
+404,16.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2493,notebook | laptop | computer keyboard,notebook,0.2827,notebook | laptop | computer keyboard
+405,16.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2797,notebook | laptop | computer keyboard,notebook,0.2697,notebook | computer keyboard | crossword puzzle
+406,16.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2985,notebook | laptop | computer keyboard,notebook,0.2799,notebook | computer keyboard | laptop
+407,16.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2895,notebook | laptop | computer keyboard,notebook,0.2807,notebook | computer keyboard | laptop
+408,17.0000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2892,notebook | laptop | computer keyboard,notebook,0.3047,notebook | computer keyboard | laptop
+409,17.0417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2640,notebook | laptop | computer keyboard,notebook,0.2999,notebook | computer keyboard | laptop
+410,17.0833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3098,notebook | laptop | computer keyboard,notebook,0.3298,notebook | laptop | computer keyboard
+411,17.1250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3293,notebook | laptop | computer keyboard,notebook,0.3218,notebook | computer keyboard | laptop
+412,17.1667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3485,notebook | laptop | computer keyboard,notebook,0.3473,notebook | laptop | computer keyboard
+413,17.2083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3377,notebook | laptop | computer keyboard,notebook,0.3426,notebook | computer keyboard | laptop
+414,17.2500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3471,notebook | laptop | computer keyboard,notebook,0.3435,notebook | computer keyboard | laptop
+415,17.2917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3241,notebook | laptop | computer keyboard,notebook,0.3383,notebook | computer keyboard | laptop
+416,17.3333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3094,notebook | laptop | computer keyboard,notebook,0.3305,notebook | computer keyboard | laptop
+417,17.3750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2879,notebook | laptop | computer keyboard,notebook,0.3295,notebook | computer keyboard | laptop
+418,17.4167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3243,notebook | laptop | computer keyboard,notebook,0.3372,notebook | computer keyboard | laptop
+419,17.4583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3196,notebook | laptop | computer keyboard,notebook,0.3289,notebook | computer keyboard | laptop
+420,17.5000,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3260,notebook | laptop | computer keyboard,notebook,0.3288,notebook | computer keyboard | laptop
+421,17.5417,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3350,notebook | laptop | computer keyboard,notebook,0.3319,notebook | computer keyboard | laptop
+422,17.5833,4.0000,kilka,coffee mug; computer keyboard,notebook,0.3198,notebook | computer keyboard | laptop,notebook,0.3370,notebook | computer keyboard | laptop
+423,17.6250,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2938,notebook | computer keyboard | laptop,notebook,0.3327,notebook | computer keyboard | laptop
+424,17.6667,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2686,notebook | computer keyboard | laptop,notebook,0.3438,notebook | laptop | computer keyboard
+425,17.7083,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2709,notebook | computer keyboard | laptop,notebook,0.3244,notebook | computer keyboard | laptop
+426,17.7500,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2550,notebook | computer keyboard | laptop,notebook,0.3286,notebook | computer keyboard | laptop
+427,17.7917,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2492,notebook | computer keyboard | laptop,notebook,0.3230,notebook | computer keyboard | laptop
+428,17.8333,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2522,notebook | computer keyboard | laptop,notebook,0.3259,notebook | computer keyboard | laptop
+429,17.8750,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2442,notebook | computer keyboard | laptop,notebook,0.3104,notebook | computer keyboard | laptop
+430,17.9167,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2436,notebook | computer keyboard | laptop,notebook,0.3260,notebook | computer keyboard | laptop
+431,17.9583,4.0000,kilka,coffee mug; computer keyboard,notebook,0.2414,notebook | computer keyboard | laptop,notebook,0.3273,notebook | computer keyboard | laptop
+432,18.0000,,brak,,notebook,0.2649,notebook | computer keyboard | laptop,notebook,0.3407,notebook | computer keyboard | laptop
+433,18.0417,,brak,,notebook,0.2980,notebook | laptop | computer keyboard,notebook,0.3159,notebook | crossword puzzle | laptop
+434,18.0833,,brak,,notebook,0.2707,notebook | space bar | laptop,notebook,0.3014,notebook | crossword puzzle | laptop
+435,18.1250,,brak,,notebook,0.3396,notebook | laptop | computer keyboard,notebook,0.2200,notebook | crossword puzzle | laptop
+436,18.1667,,brak,,notebook,0.4445,notebook | laptop | space bar,crossword puzzle,0.1743,crossword puzzle | laptop | notebook
+437,18.2083,,brak,,notebook,0.3962,notebook | laptop | hand-held computer,crossword puzzle,0.1387,crossword puzzle | laptop | notebook
+438,18.2500,,brak,,pajama,0.2739,pajama | window screen | window shade,wool,0.1192,wool | shower curtain | pajama
+439,18.2917,,brak,,pajama,0.1906,pajama | bath towel | window shade,wool,0.1150,wool | pajama | bath towel
+440,18.3333,,brak,,pajama,0.1791,pajama | window shade | potter's wheel,window shade,0.0963,window shade | wool | pajama
+441,18.3750,,brak,,window shade,0.1311,window shade | pajama | cellular telephone,window shade,0.4324,window shade | pajama | window screen
+442,18.4167,,brak,,window shade,0.1664,window shade | cellular telephone | pajama,window shade,0.4691,window shade | window screen | pajama
+443,18.4583,,brak,,window shade,0.2447,window shade | window screen | pot,window shade,0.3597,window shade | shoji | window screen
+444,18.5000,,brak,,window shade,0.2398,window shade | window screen | cardigan,window shade,0.3499,window shade | shoji | window screen
+445,18.5417,,brak,,window shade,0.2669,window shade | window screen | cardigan,window shade,0.3646,window shade | shoji | window screen
+446,18.5833,,brak,,window shade,0.2702,window shade | window screen | cardigan,window shade,0.3665,window shade | shoji | window screen
+447,18.6250,,brak,,window shade,0.2638,window shade | window screen | pot,window shade,0.3542,window shade | shoji | window screen
+448,18.6667,,brak,,window shade,0.2730,window shade | window screen | pot,window shade,0.3636,window shade | shoji | window screen
+449,18.7083,,brak,,window shade,0.2785,window shade | window screen | pot,window shade,0.3616,window shade | shoji | window screen
+450,18.7500,,brak,,window shade,0.2707,window shade | window screen | pot,window shade,0.3622,window shade | shoji | window screen
+451,18.7917,,brak,,window shade,0.2729,window shade | window screen | pot,window shade,0.3732,window shade | shoji | window screen
+452,18.8333,,brak,,window shade,0.2619,window shade | window screen | pot,window shade,0.3778,window shade | shoji | window screen
+453,18.8750,,brak,,window shade,0.2559,window shade | window screen | pot,window shade,0.3848,window shade | shoji | window screen
+454,18.9167,,brak,,window shade,0.2575,window shade | window screen | pot,window shade,0.3855,window shade | shoji | window screen
+455,18.9583,,brak,,window shade,0.2524,window shade | window screen | pot,window shade,0.3937,window shade | shoji | window screen
+456,19.0000,,brak,,window shade,0.2609,window shade | window screen | pot,window shade,0.3770,window shade | shoji | window screen
+457,19.0417,,brak,,window shade,0.2947,window shade | window screen | pot,window shade,0.3752,window shade | shoji | window screen
+458,19.0833,,brak,,window shade,0.2949,window shade | window screen | pot,window shade,0.3658,window shade | shoji | window screen
+459,19.1250,,brak,,window shade,0.3040,window shade | window screen | pot,window shade,0.3607,window shade | shoji | window screen
+460,19.1667,,brak,,window shade,0.3117,window shade | window screen | pot,window shade,0.3484,window shade | shoji | window screen
+461,19.2083,,brak,,window shade,0.3316,window shade | window screen | pot,window shade,0.3629,window shade | shoji | window screen
+462,19.2500,,brak,,window shade,0.3555,window shade | window screen | pot,window shade,0.3523,window shade | shoji | window screen
+463,19.2917,,brak,,window shade,0.3636,window shade | window screen | pot,window shade,0.3625,window shade | shoji | window screen
+464,19.3333,,brak,,window shade,0.3579,window shade | window screen | pot,window shade,0.3630,window shade | shoji | window screen
+465,19.3750,,brak,,window shade,0.3582,window shade | window screen | pot,window shade,0.3783,window shade | shoji | window screen
+466,19.4167,,brak,,window shade,0.3697,window shade | window screen | pot,window shade,0.3764,window shade | shoji | window screen
+467,19.4583,,brak,,window shade,0.3456,window shade | window screen | pot,window shade,0.3814,window shade | shoji | window screen
+468,19.5000,,brak,,window shade,0.3747,window shade | window screen | pot,window shade,0.3778,window shade | shoji | window screen
+469,19.5417,,brak,,window shade,0.3346,window shade | window screen | pot,window shade,0.3706,window shade | shoji | window screen
+470,19.5833,,brak,,window shade,0.3093,window shade | window screen | pot,window shade,0.3715,window shade | shoji | window screen
+471,19.6250,,brak,,window shade,0.3050,window shade | window screen | bath towel,window shade,0.4032,window shade | shoji | window screen
+472,19.6667,,brak,,window shade,0.2852,window shade | window screen | pot,window shade,0.3990,window shade | shoji | window screen
+473,19.7083,,brak,,window shade,0.3357,window shade | window screen | pot,window shade,0.4101,window shade | shoji | window screen
+474,19.7500,,brak,,window shade,0.3371,window shade | window screen | pot,window shade,0.4102,window shade | shoji | window screen
+475,19.7917,,brak,,window shade,0.3519,window shade | window screen | pot,window shade,0.4198,window shade | shoji | window screen
+476,19.8333,,brak,,window shade,0.3477,window shade | window screen | pot,window shade,0.4233,window shade | shoji | window screen
+477,19.8750,,brak,,window shade,0.2565,window shade | window screen | coffee mug,window shade,0.4235,window shade | shoji | window screen
+478,19.9167,,brak,,window shade,0.2821,window shade | window screen | coffee mug,window shade,0.4276,window shade | shoji | window screen
+479,19.9583,,brak,,window shade,0.3191,window shade | window screen | pot,window shade,0.4386,window shade | shoji | window screen
+480,20.0000,,brak,,window shade,0.2911,window shade | window screen | bath towel,window shade,0.4299,window shade | window screen | shoji
+481,20.0417,,brak,,window shade,0.2896,window shade | window screen | pot,window shade,0.4249,window shade | window screen | shoji
+482,20.0833,,brak,,window shade,0.2847,window shade | window screen | coffee mug,window shade,0.4190,window shade | shoji | window screen
+483,20.1250,,brak,,window shade,0.2428,window shade | coffee mug | window screen,window shade,0.4146,window shade | window screen | shoji
+484,20.1667,,brak,,window shade,0.2663,window shade | coffee mug | window screen,window shade,0.4252,window shade | window screen | jean
+485,20.2083,,brak,,window shade,0.2110,window shade | window screen | bath towel,window shade,0.4489,window shade | window screen | shoji
+486,20.2500,,brak,,window shade,0.2043,window shade | bath towel | pot,window shade,0.4182,window shade | window screen | shoji
+487,20.2917,,brak,,window shade,0.2096,window shade | bath towel | window screen,window shade,0.4115,window shade | window screen | shoji
+488,20.3333,,brak,,window shade,0.1921,window shade | bath towel | pot,window shade,0.4164,window shade | window screen | shoji
+489,20.3750,,brak,,window shade,0.1984,window shade | bath towel | coffee mug,window shade,0.4336,window shade | shoji | window screen
+490,20.4167,,brak,,window shade,0.1722,window shade | bath towel | coffee mug,window shade,0.3978,window shade | shoji | jean
+491,20.4583,,brak,,window shade,0.2053,window shade | bath towel | pajama,window shade,0.4009,window shade | shoji | jean
+492,20.5000,,brak,,window shade,0.1744,window shade | pajama | bath towel,window shade,0.4267,window shade | jean | shoji
+493,20.5417,,brak,,window shade,0.1912,window shade | pajama | bath towel,window shade,0.4331,window shade | jean | shoji
+494,20.5833,,brak,,window shade,0.2955,window shade | pajama | window screen,window shade,0.4391,window shade | jean | shoji
+495,20.6250,,brak,,window shade,0.2625,window shade | pajama | cellular telephone,window shade,0.4263,window shade | shoji | jean
+496,20.6667,,brak,,window shade,0.2005,window shade | cellular telephone | pajama,window shade,0.4192,window shade | shoji | jean
+497,20.7083,,brak,,window shade,0.2119,window shade | cellular telephone | pajama,window shade,0.4196,window shade | shoji | jean
+498,20.7500,,brak,,window shade,0.1863,window shade | cellular telephone | pajama,window shade,0.4150,window shade | shoji | jean
+499,20.7917,,brak,,window shade,0.1736,window shade | pajama | cellular telephone,window shade,0.4044,window shade | shoji | jean
+500,20.8333,,brak,,window shade,0.1474,window shade | pajama | eggnog,window shade,0.3901,window shade | shoji | jean
+501,20.8750,,brak,,window shade,0.1582,window shade | pajama | cellular telephone,window shade,0.3931,window shade | shoji | jean
+502,20.9167,,brak,,window shade,0.1691,window shade | pajama | cellular telephone,window shade,0.3898,window shade | shoji | jean
+503,20.9583,,brak,,window shade,0.1975,window shade | pajama | cellular telephone,window shade,0.3966,window shade | shoji | jean
+504,21.0000,,brak,,window shade,0.2152,window shade | cellular telephone | pajama,window shade,0.4189,window shade | shoji | jean
+505,21.0417,,brak,,window shade,0.1703,window shade | cellular telephone | pajama,window shade,0.4152,window shade | shoji | sliding door
+506,21.0833,,brak,,window shade,0.1491,window shade | cellular telephone | pajama,window shade,0.4091,window shade | shoji | sliding door
+507,21.1250,,brak,,window shade,0.1462,window shade | cellular telephone | eggnog,window shade,0.4089,window shade | shoji | sliding door
+508,21.1667,,brak,,window shade,0.1500,window shade | cellular telephone | eggnog,window shade,0.4471,window shade | shoji | sliding door
+509,21.2083,,brak,,window shade,0.1768,window shade | cellular telephone | eggnog,window shade,0.4373,window shade | shoji | sliding door
+510,21.2500,,brak,,window shade,0.1654,window shade | cellular telephone | eggnog,window shade,0.4411,window shade | shoji | jean
+511,21.2917,,brak,,window shade,0.1719,window shade | cellular telephone | eggnog,window shade,0.4352,window shade | shoji | jean
+512,21.3333,,brak,,window shade,0.1722,window shade | cellular telephone | eggnog,window shade,0.4342,window shade | shoji | jean
+513,21.3750,,brak,,window shade,0.1615,window shade | cellular telephone | pajama,window shade,0.4097,window shade | shoji | jean
+514,21.4167,,brak,,window shade,0.1699,window shade | cellular telephone | pajama,window shade,0.3850,window shade | shoji | jean
+515,21.4583,,brak,,window shade,0.1847,window shade | cellular telephone | ocarina,window shade,0.3712,window shade | shoji | jean
+516,21.5000,,brak,,window shade,0.1807,window shade | cellular telephone | ocarina,window shade,0.3997,window shade | shoji | jean
+517,21.5417,,brak,,window shade,0.1695,window shade | cellular telephone | pajama,window shade,0.4164,window shade | shoji | jean
+518,21.5833,,brak,,window shade,0.1826,window shade | cellular telephone | ocarina,window shade,0.4147,window shade | shoji | jean
+519,21.6250,,brak,,window shade,0.1694,window shade | cellular telephone | ocarina,window shade,0.4016,window shade | shoji | jean
+520,21.6667,,brak,,window shade,0.1714,window shade | cellular telephone | ocarina,window shade,0.3998,window shade | shoji | jean
+521,21.7083,,brak,,window shade,0.1614,window shade | cellular telephone | ocarina,window shade,0.4114,window shade | shoji | jean
+522,21.7500,,brak,,window shade,0.1701,window shade | cellular telephone | ocarina,window shade,0.4269,window shade | shoji | jean
+523,21.7917,,brak,,window shade,0.1784,window shade | cellular telephone | ocarina,window shade,0.4379,window shade | shoji | window screen
+524,21.8333,,brak,,window shade,0.1776,window shade | cellular telephone | pajama,window shade,0.4363,window shade | shoji | window screen
+525,21.8750,,brak,,window shade,0.1901,window shade | cellular telephone | pajama,window shade,0.4464,window shade | shoji | window screen
+526,21.9167,,brak,,window shade,0.1884,window shade | cellular telephone | pajama,window shade,0.4393,window shade | shoji | window screen
+527,21.9583,,brak,,window shade,0.1906,window shade | cellular telephone | ocarina,window shade,0.4297,window shade | shoji | window screen
+528,22.0000,,brak,,window shade,0.1783,window shade | cellular telephone | ocarina,window shade,0.4207,window shade | shoji | window screen
+529,22.0417,,brak,,window shade,0.2011,window shade | cellular telephone | ocarina,window shade,0.4335,window shade | shoji | window screen
+530,22.0833,,brak,,window shade,0.1883,window shade | cellular telephone | pajama,window shade,0.4100,window shade | shoji | window screen
+531,22.1250,,brak,,window shade,0.1784,window shade | cellular telephone | ocarina,window shade,0.4130,window shade | shoji | window screen
+532,22.1667,,brak,,window shade,0.1912,window shade | cellular telephone | ocarina,window shade,0.4123,window shade | shoji | window screen
+533,22.2083,,brak,,window shade,0.2218,window shade | cellular telephone | ocarina,window shade,0.4139,window shade | shoji | window screen
+534,22.2500,,brak,,window shade,0.2101,window shade | cellular telephone | pajama,window shade,0.4107,window shade | shoji | window screen
+535,22.2917,,brak,,window shade,0.2443,window shade | cellular telephone | pajama,window shade,0.4116,window shade | shoji | window screen
+536,22.3333,,brak,,window shade,0.2504,window shade | cellular telephone | pajama,window shade,0.4181,window shade | shoji | window screen
+537,22.3750,,brak,,window shade,0.2291,window shade | cellular telephone | pajama,window shade,0.4179,window shade | shoji | sliding door
+538,22.4167,,brak,,window shade,0.2378,window shade | cellular telephone | pajama,window shade,0.4173,window shade | shoji | sliding door
+539,22.4583,,brak,,window shade,0.2192,window shade | cellular telephone | pajama,window shade,0.4195,window shade | shoji | window screen
+540,22.5000,,brak,,window shade,0.2052,window shade | cellular telephone | pajama,window shade,0.4235,window shade | shoji | window screen
+541,22.5417,,brak,,window shade,0.2155,window shade | cellular telephone | pajama,window shade,0.4235,window shade | shoji | window screen
+542,22.5833,,brak,,window shade,0.1778,window shade | cellular telephone | pajama,window shade,0.4232,window shade | shoji | window screen
+543,22.6250,,brak,,window shade,0.2011,window shade | pajama | cellular telephone,window shade,0.4409,window shade | window screen | shoji
+544,22.6667,,brak,,window shade,0.2432,window shade | pajama | cellular telephone,window shade,0.4120,window shade | window screen | shoji
+545,22.7083,,brak,,window shade,0.2582,window shade | pajama | window screen,window shade,0.4171,window shade | window screen | shoji
+546,22.7500,,brak,,window shade,0.2853,window shade | window screen | pajama,window shade,0.3927,window shade | window screen | shoji
+547,22.7917,,brak,,window shade,0.3586,window shade | window screen | pot,window shade,0.3980,window shade | shoji | window screen
+548,22.8333,,brak,,window shade,0.2527,window shade | window screen | bathtub,window shade,0.3522,window shade | shoji | window screen
+549,22.8750,,brak,,window shade,0.0974,window shade | dining table | shower curtain,window shade,0.3970,window shade | shoji | dining table
+550,22.9167,,brak,,window shade,0.1203,window shade | dining table | tub,window shade,0.3916,window shade | shoji | dining table
+551,22.9583,,brak,,window shade,0.2130,window shade | dining table | shoji,window shade,0.2742,window shade | shoji | dining table
+552,23.0000,,brak,,window shade,0.1615,window shade | dining table | shoji,window shade,0.3279,window shade | dining table | shoji
+553,23.0417,,brak,,window shade,0.1747,window shade | dining table | shoji,window shade,0.3539,window shade | dining table | shoji
+554,23.0833,,brak,,window shade,0.1738,window shade | dining table | shoji,window shade,0.3529,window shade | dining table | shoji
+555,23.1250,,brak,,window shade,0.1632,window shade | dining table | shoji,window shade,0.3577,window shade | dining table | shoji
+556,23.1667,,brak,,window shade,0.1472,window shade | dining table | shoji,window shade,0.3548,window shade | dining table | shoji
+557,23.2083,,brak,,window shade,0.1428,window shade | dining table | shoji,window shade,0.3705,window shade | dining table | shoji
+558,23.2500,,brak,,window shade,0.1166,window shade | dining table | desk,window shade,0.3823,window shade | dining table | shoji
+559,23.2917,,brak,,window shade,0.0963,window shade | dining table | desk,window shade,0.3637,window shade | dining table | shoji
+560,23.3333,,brak,,window shade,0.0933,window shade | dining table | shoji,window shade,0.3509,window shade | dining table | shoji
+561,23.3750,,brak,,window shade,0.0922,window shade | dining table | shoji,window shade,0.4203,window shade | dining table | shoji
+562,23.4167,,brak,,window shade,0.0961,window shade | dining table | shoji,window shade,0.4797,window shade | dining table | shoji
+563,23.4583,,brak,,window shade,0.1058,window shade | dining table | shoji,window shade,0.4197,window shade | dining table | shoji
+564,23.5000,,brak,,window shade,0.1125,window shade | dining table | shoji,window shade,0.3838,window shade | dining table | shoji
+565,23.5417,,brak,,window shade,0.1111,window shade | dining table | shoji,window shade,0.3826,window shade | dining table | shoji
+566,23.5833,,brak,,window shade,0.1119,window shade | dining table | shoji,window shade,0.3784,window shade | dining table | shoji
+567,23.6250,,brak,,window shade,0.1133,window shade | dining table | shoji,window shade,0.3757,window shade | dining table | shoji
+568,23.6667,,brak,,window shade,0.1134,window shade | dining table | shoji,window shade,0.3711,window shade | dining table | shoji
+569,23.7083,,brak,,window shade,0.1130,window shade | dining table | shoji,window shade,0.3849,window shade | dining table | shoji
+570,23.7500,,brak,,window shade,0.1111,window shade | dining table | shoji,window shade,0.3822,window shade | dining table | shoji
+571,23.7917,,brak,,window shade,0.1122,window shade | dining table | shoji,window shade,0.3750,window shade | dining table | shoji
+572,23.8333,,brak,,window shade,0.1129,window shade | dining table | shoji,window shade,0.3702,window shade | dining table | shoji
+573,23.8750,,brak,,window shade,0.1150,window shade | dining table | shoji,window shade,0.3807,window shade | dining table | shoji
+574,23.9167,,brak,,window shade,0.1160,window shade | dining table | shoji,window shade,0.3786,window shade | dining table | shoji
+575,23.9583,,brak,,window shade,0.1154,window shade | dining table | shoji,window shade,0.3916,window shade | dining table | shoji
+576,24.0000,,brak,,window shade,0.1187,window shade | dining table | shoji,window shade,0.4010,window shade | dining table | shoji
+577,24.0417,,brak,,window shade,0.1105,window shade | dining table | shoji,window shade,0.3763,window shade | dining table | shoji
+578,24.0833,,brak,,window shade,0.0879,window shade | dining table | pot,window shade,0.4163,window shade | dining table | shoji
+579,24.1250,,brak,,dining table,0.1111,dining table | window shade | desk,window shade,0.4298,window shade | dining table | shoji
+580,24.1667,,brak,,dining table,0.1252,dining table | window shade | desk,window shade,0.4293,window shade | dining table | shoji
+581,24.2083,,brak,,dining table,0.1253,dining table | window shade | desk,window shade,0.4098,window shade | dining table | shoji
+582,24.2500,,brak,,dining table,0.1140,dining table | window shade | desk,window shade,0.4092,window shade | dining table | shoji
+583,24.2917,,brak,,window shade,0.0936,window shade | dining table | desk,window shade,0.4442,window shade | dining table | shoji
+584,24.3333,,brak,,window shade,0.0997,window shade | dining table | desk,window shade,0.4589,window shade | dining table | shoji
+585,24.3750,,brak,,window shade,0.1097,window shade | dining table | pot,window shade,0.4944,window shade | dining table | shoji
+586,24.4167,,brak,,window shade,0.1125,window shade | dining table | pot,window shade,0.5032,window shade | dining table | shoji
+587,24.4583,,brak,,window shade,0.1125,window shade | dining table | pot,window shade,0.4971,window shade | dining table | shoji
+588,24.5000,,brak,,window shade,0.1140,window shade | dining table | pot,window shade,0.4994,window shade | dining table | shoji
+589,24.5417,,brak,,window shade,0.1150,window shade | dining table | pot,window shade,0.4955,window shade | dining table | shoji
+590,24.5833,,brak,,window shade,0.1138,window shade | dining table | pot,window shade,0.4940,window shade | dining table | shoji
+591,24.6250,,brak,,window shade,0.1146,window shade | dining table | pot,window shade,0.4890,window shade | dining table | shoji
+592,24.6667,,brak,,window shade,0.1156,window shade | dining table | pot,window shade,0.4845,window shade | dining table | shoji
+593,24.7083,,brak,,window shade,0.1158,window shade | dining table | shoji,window shade,0.4841,window shade | dining table | shoji
+594,24.7500,,brak,,window shade,0.1116,window shade | dining table | shoji,window shade,0.4943,window shade | dining table | shoji
+595,24.7917,,brak,,window shade,0.1145,window shade | dining table | shoji,window shade,0.4957,window shade | dining table | shoji
+596,24.8333,,brak,,window shade,0.1102,window shade | dining table | shoji,window shade,0.4940,window shade | dining table | shoji
+597,24.8750,,brak,,window shade,0.1106,window shade | dining table | shoji,window shade,0.4950,window shade | dining table | shoji
+598,24.9167,,brak,,window shade,0.1125,window shade | dining table | shoji,window shade,0.4952,window shade | dining table | shoji
+599,24.9583,,brak,,window shade,0.1131,window shade | dining table | shoji,window shade,0.4986,window shade | dining table | shoji
+600,25.0000,,brak,,window shade,0.1147,window shade | dining table | shoji,window shade,0.5008,window shade | dining table | shoji
+601,25.0417,,brak,,window shade,0.1119,window shade | dining table | pot,window shade,0.4876,window shade | dining table | shoji
+602,25.0833,,brak,,window shade,0.1109,window shade | dining table | pot,window shade,0.4903,window shade | dining table | shoji
+603,25.1250,,brak,,window shade,0.1181,window shade | dining table | pot,window shade,0.4897,window shade | dining table | shoji
+604,25.1667,,brak,,window shade,0.1152,window shade | dining table | pot,window shade,0.4946,window shade | dining table | shoji
+605,25.2083,,brak,,window shade,0.1162,window shade | dining table | desk,window shade,0.4982,window shade | dining table | shoji
+606,25.2500,,brak,,window shade,0.1137,window shade | dining table | pot,window shade,0.4911,window shade | dining table | shoji
+607,25.2917,,brak,,window shade,0.1133,window shade | dining table | pot,window shade,0.4889,window shade | dining table | shoji
+608,25.3333,,brak,,window shade,0.1112,window shade | dining table | pot,window shade,0.4869,window shade | dining table | shoji
+609,25.3750,,brak,,window shade,0.1125,window shade | dining table | pot,window shade,0.4888,window shade | dining table | shoji
+610,25.4167,,brak,,window shade,0.1113,window shade | dining table | pot,window shade,0.4984,window shade | dining table | shoji
+611,25.4583,,brak,,window shade,0.1151,window shade | dining table | pot,window shade,0.4970,window shade | dining table | shoji
+612,25.5000,,brak,,window shade,0.1137,window shade | dining table | pot,window shade,0.4977,window shade | dining table | shoji
+613,25.5417,,brak,,window shade,0.1134,window shade | dining table | pot,window shade,0.5094,window shade | dining table | shoji
+614,25.5833,,brak,,window shade,0.1102,window shade | dining table | pot,window shade,0.5080,window shade | dining table | shoji
+615,25.6250,,brak,,window shade,0.1114,window shade | dining table | pot,window shade,0.5057,window shade | dining table | shoji
+616,25.6667,,brak,,window shade,0.1111,window shade | dining table | pot,window shade,0.5012,window shade | dining table | shoji
+617,25.7083,,brak,,window shade,0.1088,window shade | dining table | pot,window shade,0.4979,window shade | dining table | shoji
+618,25.7500,,brak,,window shade,0.1094,window shade | dining table | pot,window shade,0.4955,window shade | dining table | shoji
+619,25.7917,,brak,,window shade,0.1109,window shade | dining table | pot,window shade,0.4955,window shade | dining table | shoji
+620,25.8333,,brak,,window shade,0.1112,window shade | dining table | pot,window shade,0.4975,window shade | dining table | shoji
+621,25.8750,,brak,,window shade,0.1121,window shade | dining table | pot,window shade,0.4958,window shade | dining table | shoji
+622,25.9167,,brak,,window shade,0.1119,window shade | dining table | pot,window shade,0.4994,window shade | dining table | shoji
+623,25.9583,,brak,,window shade,0.1092,window shade | dining table | pot,window shade,0.5043,window shade | dining table | shoji
+624,26.0000,,brak,,window shade,0.1063,window shade | dining table | pot,window shade,0.5035,window shade | dining table | shoji
+625,26.0417,,brak,,window shade,0.1076,window shade | dining table | pot,window shade,0.5004,window shade | dining table | shoji
+626,26.0833,,brak,,window shade,0.1078,window shade | dining table | pot,window shade,0.4994,window shade | dining table | shoji
+627,26.1250,,brak,,window shade,0.1056,window shade | dining table | pot,window shade,0.5039,window shade | dining table | shoji
+628,26.1667,,brak,,window shade,0.1023,window shade | dining table | pot,window shade,0.5107,window shade | dining table | shoji
+629,26.2083,,brak,,window shade,0.1068,window shade | dining table | pot,window shade,0.5065,window shade | dining table | shoji
+630,26.2500,,brak,,window shade,0.1081,window shade | dining table | pot,window shade,0.5126,window shade | dining table | shoji
+631,26.2917,,brak,,window shade,0.1081,window shade | dining table | pot,window shade,0.5161,window shade | dining table | shoji
+632,26.3333,,brak,,window shade,0.1085,window shade | dining table | pot,window shade,0.5066,window shade | dining table | shoji
+633,26.3750,,brak,,window shade,0.1096,window shade | dining table | pot,window shade,0.5099,window shade | dining table | shoji
+634,26.4167,,brak,,window shade,0.1107,window shade | dining table | pot,window shade,0.5051,window shade | dining table | shoji
+635,26.4583,,brak,,window shade,0.1114,window shade | dining table | shoji,window shade,0.5118,window shade | dining table | shoji
+636,26.5000,,brak,,window shade,0.1120,window shade | dining table | shoji,window shade,0.5092,window shade | dining table | shoji
+637,26.5417,,brak,,window shade,0.1102,window shade | dining table | shoji,window shade,0.5103,window shade | dining table | shoji
+638,26.5833,,brak,,window shade,0.1109,window shade | dining table | shoji,window shade,0.5047,window shade | dining table | shoji
+639,26.6250,,brak,,window shade,0.1074,window shade | dining table | shoji,window shade,0.5069,window shade | dining table | shoji
+640,26.6667,,brak,,window shade,0.1097,window shade | dining table | shoji,window shade,0.4958,window shade | dining table | shoji
+641,26.7083,,brak,,window shade,0.1125,window shade | dining table | shoji,window shade,0.4972,window shade | dining table | shoji
+642,26.7500,,brak,,window shade,0.1132,window shade | dining table | shoji,window shade,0.5017,window shade | dining table | shoji
+643,26.7917,,brak,,window shade,0.1082,window shade | dining table | pot,window shade,0.5003,window shade | dining table | shoji
+644,26.8333,,brak,,window shade,0.0851,window shade | dining table | shoji,window shade,0.4534,window shade | dining table | shoji
+645,26.8750,,brak,,window shade,0.0786,window shade | dining table | shoji,window shade,0.3508,window shade | shoji | dining table
+646,26.9167,,brak,,window shade,0.0774,window shade | dining table | shoji,window shade,0.3593,window shade | shoji | dining table
+647,26.9583,,brak,,shoji,0.0835,shoji | window shade | dining table,window shade,0.2491,window shade | shoji | bookcase
+648,27.0000,,brak,,shoji,0.0766,shoji | dining table | window shade,window shade,0.2014,window shade | shoji | dining table
+649,27.0417,,brak,,window shade,0.0724,window shade | shoji | dining table,window shade,0.2186,window shade | shoji | dining table
+650,27.0833,,brak,,shoji,0.0786,shoji | dining table | window shade,window shade,0.2468,window shade | shoji | dining table
+651,27.1250,,brak,,shoji,0.0748,shoji | window shade | dining table,window shade,0.1834,window shade | shoji | dining table
+652,27.1667,,brak,,shoji,0.0798,shoji | dining table | window shade,window shade,0.2261,window shade | shoji | dining table
+653,27.2083,,brak,,dining table,0.0810,dining table | shoji | window shade,dining table,0.1647,dining table | window shade | shoji
+654,27.2500,,brak,,dining table,0.1244,dining table | shoji | window shade,dining table,0.2856,dining table | window shade | restaurant
+655,27.2917,,brak,,dining table,0.1694,dining table | shoji | desk,dining table,0.3497,dining table | shoji | window shade
+656,27.3333,,brak,,dining table,0.1712,dining table | shoji | restaurant,dining table,0.3804,dining table | window shade | shoji
+657,27.3750,,brak,,shoji,0.1311,shoji | dining table | window shade,dining table,0.3246,dining table | window shade | shoji
+658,27.4167,,brak,,dining table,0.1130,dining table | shoji | pot,dining table,0.2984,dining table | window shade | shoji
+659,27.4583,,brak,,dining table,0.0497,dining table | pool table | desk,theater curtain,0.0509,theater curtain | prayer rug | four-poster

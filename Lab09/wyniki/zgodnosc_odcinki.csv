@@ -1,0 +1,5 @@
+odcinek,przedzial_s,klasa_docelowa,model,klatki,trafienia_top1,top1_%,trafienia_top3,top3_%
+0,"[0, 5)",coffee mug,ResNet-50,120,0,0.0,0,0.0
+0,"[0, 5)",coffee mug,MobileNetV3-Large,120,0,0.0,0,0.0
+2,"[6.5, 11.5)",computer keyboard,ResNet-50,120,0,0.0,0,0.0
+2,"[6.5, 11.5)",computer keyboard,MobileNetV3-Large,120,0,0.0,0,0.0

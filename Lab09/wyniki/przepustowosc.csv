@@ -1,0 +1,9 @@
+model,N,klatki_odczytane,wywolania_modelu,czas_mediana_s,kl_s_mediana,kl_s_min,kl_s_max,aktualizacje_etykiety_na_s,osiaga_FPS_kamery
+MobileNetV3-Large,1,660,660,17.55,37.6,35.7,38.1,24.0,True
+MobileNetV3-Large,2,660,330,12.66,52.1,37.5,52.6,12.0,True
+MobileNetV3-Large,4,660,165,9.99,66.1,56.9,75.4,6.0,True
+MobileNetV3-Large,8,660,83,8.78,75.1,56.8,77.2,3.0,True
+ResNet-50,1,660,660,19.11,34.5,33.0,34.8,24.0,True
+ResNet-50,2,660,330,14.7,44.9,40.6,50.3,12.0,True
+ResNet-50,4,660,165,10.27,64.2,62.2,64.5,6.0,True
+ResNet-50,8,660,83,8.83,74.7,57.7,87.3,3.0,True

@@ -1,0 +1,6 @@
+odcinek,poczatek_s,koniec_s,typ,klasy,dlugosc_s,klatka_od,klatka_do,liczba_klatek
+0,0.0,5.0,jeden,coffee mug,5.0,0,119,120
+1,5.0,6.5,przejscie,,1.5,120,155,36
+2,6.5,11.5,jeden,computer keyboard,5.0,156,275,120
+3,11.5,12.5,przejscie,,1.0,276,299,24
+4,12.5,18.0,kilka,coffee mug; computer keyboard,5.5,300,431,132
